@@ -1,0 +1,6698 @@
+[
+  {
+    "time": "2010-05-01T00:00",
+    "temperature": 30.9,
+    "humidity": 29,
+    "wind_speed": 3.1,
+    "solar_radiation": 0.0,
+    "wbgt": 22.49,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-01T01:00",
+    "temperature": 30.0,
+    "humidity": 32,
+    "wind_speed": 3.03,
+    "solar_radiation": 0.0,
+    "wbgt": 22.22,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-01T02:00",
+    "temperature": 29.0,
+    "humidity": 37,
+    "wind_speed": 3.1,
+    "solar_radiation": 0.0,
+    "wbgt": 22.09,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-01T03:00",
+    "temperature": 28.2,
+    "humidity": 42,
+    "wind_speed": 3.1,
+    "solar_radiation": 0.0,
+    "wbgt": 22.06,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-01T04:00",
+    "temperature": 27.4,
+    "humidity": 46,
+    "wind_speed": 3.22,
+    "solar_radiation": 0.0,
+    "wbgt": 21.84,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-01T05:00",
+    "temperature": 26.8,
+    "humidity": 51,
+    "wind_speed": 2.94,
+    "solar_radiation": 0.0,
+    "wbgt": 21.89,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-01T06:00",
+    "temperature": 26.2,
+    "humidity": 56,
+    "wind_speed": 2.3,
+    "solar_radiation": 5.0,
+    "wbgt": 21.92,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-01T07:00",
+    "temperature": 27.5,
+    "humidity": 55,
+    "wind_speed": 2.28,
+    "solar_radiation": 121.0,
+    "wbgt": 23.22,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-01T08:00",
+    "temperature": 29.6,
+    "humidity": 50,
+    "wind_speed": 2.26,
+    "solar_radiation": 338.0,
+    "wbgt": 24.94,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-01T09:00",
+    "temperature": 32.0,
+    "humidity": 43,
+    "wind_speed": 1.94,
+    "solar_radiation": 564.0,
+    "wbgt": 26.59,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-01T10:00",
+    "temperature": 34.5,
+    "humidity": 36,
+    "wind_speed": 1.91,
+    "solar_radiation": 760.0,
+    "wbgt": 28.08,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-01T11:00",
+    "temperature": 36.9,
+    "humidity": 29,
+    "wind_speed": 2.11,
+    "solar_radiation": 905.0,
+    "wbgt": 29.12,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-01T12:00",
+    "temperature": 38.9,
+    "humidity": 22,
+    "wind_speed": 2.33,
+    "solar_radiation": 984.0,
+    "wbgt": 29.4,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-01T13:00",
+    "temperature": 40.2,
+    "humidity": 17,
+    "wind_speed": 2.42,
+    "solar_radiation": 994.0,
+    "wbgt": 29.15,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-01T14:00",
+    "temperature": 40.8,
+    "humidity": 15,
+    "wind_speed": 2.51,
+    "solar_radiation": 918.0,
+    "wbgt": 28.89,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-01T15:00",
+    "temperature": 40.9,
+    "humidity": 15,
+    "wind_speed": 2.67,
+    "solar_radiation": 770.0,
+    "wbgt": 28.69,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-01T16:00",
+    "temperature": 40.8,
+    "humidity": 13,
+    "wind_speed": 2.85,
+    "solar_radiation": 595.0,
+    "wbgt": 27.67,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-01T17:00",
+    "temperature": 40.0,
+    "humidity": 14,
+    "wind_speed": 2.33,
+    "solar_radiation": 314.0,
+    "wbgt": 26.89,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-01T18:00",
+    "temperature": 39.0,
+    "humidity": 16,
+    "wind_speed": 1.86,
+    "solar_radiation": 157.0,
+    "wbgt": 26.44,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-01T19:00",
+    "temperature": 37.3,
+    "humidity": 18,
+    "wind_speed": 2.82,
+    "solar_radiation": 17.0,
+    "wbgt": 25.4,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-01T20:00",
+    "temperature": 35.4,
+    "humidity": 20,
+    "wind_speed": 1.68,
+    "solar_radiation": 0.0,
+    "wbgt": 24.41,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-01T21:00",
+    "temperature": 33.0,
+    "humidity": 25,
+    "wind_speed": 0.85,
+    "solar_radiation": 0.0,
+    "wbgt": 23.55,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-01T22:00",
+    "temperature": 31.6,
+    "humidity": 33,
+    "wind_speed": 1.97,
+    "solar_radiation": 0.0,
+    "wbgt": 23.74,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-01T23:00",
+    "temperature": 30.4,
+    "humidity": 44,
+    "wind_speed": 2.55,
+    "solar_radiation": 0.0,
+    "wbgt": 24.27,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-02T00:00",
+    "temperature": 30.2,
+    "humidity": 42,
+    "wind_speed": 2.5,
+    "solar_radiation": 0.0,
+    "wbgt": 23.83,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-02T01:00",
+    "temperature": 29.5,
+    "humidity": 45,
+    "wind_speed": 2.64,
+    "solar_radiation": 0.0,
+    "wbgt": 23.6,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-02T02:00",
+    "temperature": 28.8,
+    "humidity": 43,
+    "wind_speed": 2.65,
+    "solar_radiation": 0.0,
+    "wbgt": 22.72,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-02T03:00",
+    "temperature": 28.0,
+    "humidity": 43,
+    "wind_speed": 2.4,
+    "solar_radiation": 0.0,
+    "wbgt": 22.03,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-02T04:00",
+    "temperature": 27.3,
+    "humidity": 47,
+    "wind_speed": 2.33,
+    "solar_radiation": 0.0,
+    "wbgt": 21.89,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-02T05:00",
+    "temperature": 26.7,
+    "humidity": 55,
+    "wind_speed": 2.01,
+    "solar_radiation": 0.0,
+    "wbgt": 22.27,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-02T06:00",
+    "temperature": 26.4,
+    "humidity": 63,
+    "wind_speed": 1.84,
+    "solar_radiation": 5.0,
+    "wbgt": 22.86,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-02T07:00",
+    "temperature": 28.1,
+    "humidity": 64,
+    "wind_speed": 2.25,
+    "solar_radiation": 121.0,
+    "wbgt": 24.76,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-02T08:00",
+    "temperature": 30.8,
+    "humidity": 56,
+    "wind_speed": 3.0,
+    "solar_radiation": 337.0,
+    "wbgt": 26.74,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-02T09:00",
+    "temperature": 33.6,
+    "humidity": 46,
+    "wind_speed": 2.59,
+    "solar_radiation": 561.0,
+    "wbgt": 28.4,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-02T10:00",
+    "temperature": 36.4,
+    "humidity": 36,
+    "wind_speed": 1.97,
+    "solar_radiation": 757.0,
+    "wbgt": 29.69,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-02T11:00",
+    "temperature": 38.9,
+    "humidity": 28,
+    "wind_speed": 1.71,
+    "solar_radiation": 902.0,
+    "wbgt": 30.57,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-02T12:00",
+    "temperature": 40.3,
+    "humidity": 24,
+    "wind_speed": 1.68,
+    "solar_radiation": 979.0,
+    "wbgt": 30.98,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-02T13:00",
+    "temperature": 41.7,
+    "humidity": 17,
+    "wind_speed": 1.96,
+    "solar_radiation": 935.0,
+    "wbgt": 30.19,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-02T14:00",
+    "temperature": 42.0,
+    "humidity": 15,
+    "wind_speed": 2.16,
+    "solar_radiation": 823.0,
+    "wbgt": 29.61,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-02T15:00",
+    "temperature": 42.2,
+    "humidity": 14,
+    "wind_speed": 2.02,
+    "solar_radiation": 746.0,
+    "wbgt": 29.31,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-02T16:00",
+    "temperature": 42.1,
+    "humidity": 14,
+    "wind_speed": 2.22,
+    "solar_radiation": 584.0,
+    "wbgt": 28.93,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-02T17:00",
+    "temperature": 41.7,
+    "humidity": 13,
+    "wind_speed": 1.71,
+    "solar_radiation": 395.0,
+    "wbgt": 27.98,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-02T18:00",
+    "temperature": 40.2,
+    "humidity": 15,
+    "wind_speed": 1.66,
+    "solar_radiation": 157.0,
+    "wbgt": 27.06,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-02T19:00",
+    "temperature": 38.1,
+    "humidity": 17,
+    "wind_speed": 2.24,
+    "solar_radiation": 16.0,
+    "wbgt": 25.77,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-02T20:00",
+    "temperature": 36.1,
+    "humidity": 19,
+    "wind_speed": 2.94,
+    "solar_radiation": 0.0,
+    "wbgt": 24.69,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-02T21:00",
+    "temperature": 34.5,
+    "humidity": 21,
+    "wind_speed": 3.01,
+    "solar_radiation": 0.0,
+    "wbgt": 23.9,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-02T22:00",
+    "temperature": 33.3,
+    "humidity": 23,
+    "wind_speed": 3.03,
+    "solar_radiation": 0.0,
+    "wbgt": 23.36,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-02T23:00",
+    "temperature": 32.4,
+    "humidity": 25,
+    "wind_speed": 2.91,
+    "solar_radiation": 0.0,
+    "wbgt": 23.03,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-03T00:00",
+    "temperature": 31.5,
+    "humidity": 31,
+    "wind_speed": 3.21,
+    "solar_radiation": 0.0,
+    "wbgt": 23.31,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-03T01:00",
+    "temperature": 30.6,
+    "humidity": 39,
+    "wind_speed": 3.71,
+    "solar_radiation": 0.0,
+    "wbgt": 23.74,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-03T02:00",
+    "temperature": 29.7,
+    "humidity": 49,
+    "wind_speed": 3.91,
+    "solar_radiation": 0.0,
+    "wbgt": 24.25,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-03T03:00",
+    "temperature": 28.9,
+    "humidity": 58,
+    "wind_speed": 3.5,
+    "solar_radiation": 0.0,
+    "wbgt": 24.59,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-03T04:00",
+    "temperature": 28.2,
+    "humidity": 63,
+    "wind_speed": 3.13,
+    "solar_radiation": 0.0,
+    "wbgt": 24.51,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-03T05:00",
+    "temperature": 27.6,
+    "humidity": 67,
+    "wind_speed": 2.77,
+    "solar_radiation": 0.0,
+    "wbgt": 24.38,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-03T06:00",
+    "temperature": 27.2,
+    "humidity": 69,
+    "wind_speed": 2.82,
+    "solar_radiation": 5.0,
+    "wbgt": 24.22,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-03T07:00",
+    "temperature": 28.4,
+    "humidity": 64,
+    "wind_speed": 2.92,
+    "solar_radiation": 123.0,
+    "wbgt": 25.03,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-03T08:00",
+    "temperature": 30.5,
+    "humidity": 56,
+    "wind_speed": 2.47,
+    "solar_radiation": 339.0,
+    "wbgt": 26.48,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-03T09:00",
+    "temperature": 32.7,
+    "humidity": 47,
+    "wind_speed": 2.21,
+    "solar_radiation": 561.0,
+    "wbgt": 27.75,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-03T10:00",
+    "temperature": 35.1,
+    "humidity": 39,
+    "wind_speed": 2.34,
+    "solar_radiation": 755.0,
+    "wbgt": 29.05,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-03T11:00",
+    "temperature": 37.5,
+    "humidity": 32,
+    "wind_speed": 2.64,
+    "solar_radiation": 898.0,
+    "wbgt": 30.16,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-03T12:00",
+    "temperature": 39.0,
+    "humidity": 29,
+    "wind_speed": 3.04,
+    "solar_radiation": 974.0,
+    "wbgt": 30.96,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-03T13:00",
+    "temperature": 40.4,
+    "humidity": 25,
+    "wind_speed": 3.31,
+    "solar_radiation": 983.0,
+    "wbgt": 31.26,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-03T14:00",
+    "temperature": 41.2,
+    "humidity": 22,
+    "wind_speed": 3.28,
+    "solar_radiation": 907.0,
+    "wbgt": 31.05,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-03T15:00",
+    "temperature": 41.2,
+    "humidity": 21,
+    "wind_speed": 2.53,
+    "solar_radiation": 681.0,
+    "wbgt": 30.4,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-03T16:00",
+    "temperature": 40.7,
+    "humidity": 20,
+    "wind_speed": 1.0,
+    "solar_radiation": 527.0,
+    "wbgt": 29.5,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-03T17:00",
+    "temperature": 39.9,
+    "humidity": 19,
+    "wind_speed": 0.89,
+    "solar_radiation": 231.0,
+    "wbgt": 28.09,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-03T18:00",
+    "temperature": 38.5,
+    "humidity": 23,
+    "wind_speed": 0.92,
+    "solar_radiation": 73.0,
+    "wbgt": 27.67,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-03T19:00",
+    "temperature": 36.3,
+    "humidity": 30,
+    "wind_speed": 1.88,
+    "solar_radiation": 13.0,
+    "wbgt": 27.18,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-03T20:00",
+    "temperature": 34.2,
+    "humidity": 39,
+    "wind_speed": 3.75,
+    "solar_radiation": 0.0,
+    "wbgt": 26.85,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-03T21:00",
+    "temperature": 32.5,
+    "humidity": 48,
+    "wind_speed": 4.5,
+    "solar_radiation": 0.0,
+    "wbgt": 26.62,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-03T22:00",
+    "temperature": 31.2,
+    "humidity": 53,
+    "wind_speed": 3.76,
+    "solar_radiation": 0.0,
+    "wbgt": 26.1,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-03T23:00",
+    "temperature": 30.3,
+    "humidity": 57,
+    "wind_speed": 3.26,
+    "solar_radiation": 0.0,
+    "wbgt": 25.77,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-04T00:00",
+    "temperature": 29.9,
+    "humidity": 63,
+    "wind_speed": 3.42,
+    "solar_radiation": 0.0,
+    "wbgt": 26.09,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-04T01:00",
+    "temperature": 29.9,
+    "humidity": 58,
+    "wind_speed": 3.8,
+    "solar_radiation": 0.0,
+    "wbgt": 25.51,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-04T02:00",
+    "temperature": 29.4,
+    "humidity": 56,
+    "wind_speed": 3.71,
+    "solar_radiation": 0.0,
+    "wbgt": 24.82,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-04T03:00",
+    "temperature": 28.4,
+    "humidity": 59,
+    "wind_speed": 2.52,
+    "solar_radiation": 0.0,
+    "wbgt": 24.26,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-04T04:00",
+    "temperature": 27.6,
+    "humidity": 65,
+    "wind_speed": 2.18,
+    "solar_radiation": 0.0,
+    "wbgt": 24.18,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-04T05:00",
+    "temperature": 26.8,
+    "humidity": 71,
+    "wind_speed": 1.79,
+    "solar_radiation": 0.0,
+    "wbgt": 24.05,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-04T06:00",
+    "temperature": 26.3,
+    "humidity": 76,
+    "wind_speed": 1.92,
+    "solar_radiation": 6.0,
+    "wbgt": 24.09,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-04T07:00",
+    "temperature": 27.5,
+    "humidity": 73,
+    "wind_speed": 2.22,
+    "solar_radiation": 124.0,
+    "wbgt": 25.15,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-04T08:00",
+    "temperature": 29.3,
+    "humidity": 65,
+    "wind_speed": 2.11,
+    "solar_radiation": 339.0,
+    "wbgt": 26.4,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-04T09:00",
+    "temperature": 31.7,
+    "humidity": 54,
+    "wind_speed": 2.11,
+    "solar_radiation": 562.0,
+    "wbgt": 27.75,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-04T10:00",
+    "temperature": 34.2,
+    "humidity": 43,
+    "wind_speed": 2.25,
+    "solar_radiation": 755.0,
+    "wbgt": 28.87,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-04T11:00",
+    "temperature": 36.6,
+    "humidity": 35,
+    "wind_speed": 2.42,
+    "solar_radiation": 898.0,
+    "wbgt": 29.94,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-04T12:00",
+    "temperature": 38.5,
+    "humidity": 28,
+    "wind_speed": 2.92,
+    "solar_radiation": 976.0,
+    "wbgt": 30.36,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-04T13:00",
+    "temperature": 39.9,
+    "humidity": 24,
+    "wind_speed": 3.52,
+    "solar_radiation": 985.0,
+    "wbgt": 30.63,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-04T14:00",
+    "temperature": 40.8,
+    "humidity": 22,
+    "wind_speed": 3.95,
+    "solar_radiation": 921.0,
+    "wbgt": 30.74,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-04T15:00",
+    "temperature": 41.1,
+    "humidity": 21,
+    "wind_speed": 3.7,
+    "solar_radiation": 783.0,
+    "wbgt": 30.48,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-04T16:00",
+    "temperature": 41.3,
+    "humidity": 19,
+    "wind_speed": 3.51,
+    "solar_radiation": 575.0,
+    "wbgt": 29.74,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-04T17:00",
+    "temperature": 40.9,
+    "humidity": 18,
+    "wind_speed": 3.31,
+    "solar_radiation": 375.0,
+    "wbgt": 28.8,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-04T18:00",
+    "temperature": 39.8,
+    "humidity": 20,
+    "wind_speed": 2.0,
+    "solar_radiation": 157.0,
+    "wbgt": 28.1,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-04T19:00",
+    "temperature": 37.7,
+    "humidity": 23,
+    "wind_speed": 2.06,
+    "solar_radiation": 17.0,
+    "wbgt": 26.9,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-04T20:00",
+    "temperature": 35.5,
+    "humidity": 28,
+    "wind_speed": 2.69,
+    "solar_radiation": 0.0,
+    "wbgt": 26.11,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-04T21:00",
+    "temperature": 33.6,
+    "humidity": 35,
+    "wind_speed": 2.94,
+    "solar_radiation": 0.0,
+    "wbgt": 25.73,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-04T22:00",
+    "temperature": 32.0,
+    "humidity": 43,
+    "wind_speed": 2.86,
+    "solar_radiation": 0.0,
+    "wbgt": 25.53,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-04T23:00",
+    "temperature": 31.0,
+    "humidity": 50,
+    "wind_speed": 2.95,
+    "solar_radiation": 0.0,
+    "wbgt": 25.57,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-05T00:00",
+    "temperature": 30.9,
+    "humidity": 46,
+    "wind_speed": 3.3,
+    "solar_radiation": 0.0,
+    "wbgt": 24.95,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-05T01:00",
+    "temperature": 30.2,
+    "humidity": 45,
+    "wind_speed": 3.45,
+    "solar_radiation": 0.0,
+    "wbgt": 24.2,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-05T02:00",
+    "temperature": 29.2,
+    "humidity": 50,
+    "wind_speed": 3.4,
+    "solar_radiation": 0.0,
+    "wbgt": 23.93,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-05T03:00",
+    "temperature": 28.3,
+    "humidity": 57,
+    "wind_speed": 2.66,
+    "solar_radiation": 0.0,
+    "wbgt": 23.94,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-05T04:00",
+    "temperature": 27.5,
+    "humidity": 64,
+    "wind_speed": 2.28,
+    "solar_radiation": 0.0,
+    "wbgt": 23.98,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-05T05:00",
+    "temperature": 26.8,
+    "humidity": 72,
+    "wind_speed": 2.24,
+    "solar_radiation": 0.0,
+    "wbgt": 24.15,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-05T06:00",
+    "temperature": 26.3,
+    "humidity": 78,
+    "wind_speed": 2.52,
+    "solar_radiation": 6.0,
+    "wbgt": 24.27,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-05T07:00",
+    "temperature": 27.0,
+    "humidity": 77,
+    "wind_speed": 3.16,
+    "solar_radiation": 123.0,
+    "wbgt": 25.05,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-05T08:00",
+    "temperature": 28.8,
+    "humidity": 68,
+    "wind_speed": 3.0,
+    "solar_radiation": 339.0,
+    "wbgt": 26.24,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-05T09:00",
+    "temperature": 31.2,
+    "humidity": 56,
+    "wind_speed": 2.83,
+    "solar_radiation": 562.0,
+    "wbgt": 27.53,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-05T10:00",
+    "temperature": 33.8,
+    "humidity": 44,
+    "wind_speed": 2.75,
+    "solar_radiation": 754.0,
+    "wbgt": 28.65,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-05T11:00",
+    "temperature": 36.2,
+    "humidity": 35,
+    "wind_speed": 2.77,
+    "solar_radiation": 896.0,
+    "wbgt": 29.59,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-05T12:00",
+    "temperature": 37.8,
+    "humidity": 29,
+    "wind_speed": 3.05,
+    "solar_radiation": 975.0,
+    "wbgt": 29.97,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-05T13:00",
+    "temperature": 39.3,
+    "humidity": 25,
+    "wind_speed": 3.41,
+    "solar_radiation": 983.0,
+    "wbgt": 30.37,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-05T14:00",
+    "temperature": 40.3,
+    "humidity": 22,
+    "wind_speed": 3.81,
+    "solar_radiation": 918.0,
+    "wbgt": 30.35,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-05T15:00",
+    "temperature": 40.7,
+    "humidity": 21,
+    "wind_speed": 3.67,
+    "solar_radiation": 774.0,
+    "wbgt": 30.15,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-05T16:00",
+    "temperature": 40.7,
+    "humidity": 21,
+    "wind_speed": 3.67,
+    "solar_radiation": 592.0,
+    "wbgt": 29.82,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-05T17:00",
+    "temperature": 40.4,
+    "humidity": 20,
+    "wind_speed": 3.48,
+    "solar_radiation": 373.0,
+    "wbgt": 28.93,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-05T18:00",
+    "temperature": 39.4,
+    "humidity": 22,
+    "wind_speed": 2.15,
+    "solar_radiation": 167.0,
+    "wbgt": 28.29,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-05T19:00",
+    "temperature": 37.0,
+    "humidity": 26,
+    "wind_speed": 2.2,
+    "solar_radiation": 17.0,
+    "wbgt": 26.98,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-05T20:00",
+    "temperature": 34.9,
+    "humidity": 31,
+    "wind_speed": 2.91,
+    "solar_radiation": 0.0,
+    "wbgt": 26.15,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-05T21:00",
+    "temperature": 33.2,
+    "humidity": 38,
+    "wind_speed": 2.83,
+    "solar_radiation": 0.0,
+    "wbgt": 25.86,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-05T22:00",
+    "temperature": 31.9,
+    "humidity": 45,
+    "wind_speed": 2.97,
+    "solar_radiation": 0.0,
+    "wbgt": 25.72,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-05T23:00",
+    "temperature": 30.9,
+    "humidity": 51,
+    "wind_speed": 3.07,
+    "solar_radiation": 0.0,
+    "wbgt": 25.6,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-06T00:00",
+    "temperature": 30.5,
+    "humidity": 49,
+    "wind_speed": 2.94,
+    "solar_radiation": 0.0,
+    "wbgt": 24.99,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-06T01:00",
+    "temperature": 29.6,
+    "humidity": 53,
+    "wind_speed": 2.8,
+    "solar_radiation": 0.0,
+    "wbgt": 24.67,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-06T02:00",
+    "temperature": 28.5,
+    "humidity": 60,
+    "wind_speed": 2.9,
+    "solar_radiation": 0.0,
+    "wbgt": 24.46,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-06T03:00",
+    "temperature": 27.6,
+    "humidity": 67,
+    "wind_speed": 2.57,
+    "solar_radiation": 0.0,
+    "wbgt": 24.38,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-06T04:00",
+    "temperature": 26.8,
+    "humidity": 75,
+    "wind_speed": 2.73,
+    "solar_radiation": 0.0,
+    "wbgt": 24.44,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-06T05:00",
+    "temperature": 26.2,
+    "humidity": 81,
+    "wind_speed": 2.6,
+    "solar_radiation": 0.0,
+    "wbgt": 24.46,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-06T06:00",
+    "temperature": 25.8,
+    "humidity": 85,
+    "wind_speed": 2.51,
+    "solar_radiation": 6.0,
+    "wbgt": 24.47,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-06T07:00",
+    "temperature": 26.9,
+    "humidity": 82,
+    "wind_speed": 3.81,
+    "solar_radiation": 126.0,
+    "wbgt": 25.45,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-06T08:00",
+    "temperature": 29.0,
+    "humidity": 72,
+    "wind_speed": 3.21,
+    "solar_radiation": 339.0,
+    "wbgt": 26.85,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-06T09:00",
+    "temperature": 31.4,
+    "humidity": 59,
+    "wind_speed": 3.01,
+    "solar_radiation": 564.0,
+    "wbgt": 28.07,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-06T10:00",
+    "temperature": 34.0,
+    "humidity": 47,
+    "wind_speed": 2.92,
+    "solar_radiation": 759.0,
+    "wbgt": 29.26,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-06T11:00",
+    "temperature": 36.4,
+    "humidity": 37,
+    "wind_speed": 2.82,
+    "solar_radiation": 902.0,
+    "wbgt": 30.11,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-06T12:00",
+    "temperature": 38.0,
+    "humidity": 32,
+    "wind_speed": 2.92,
+    "solar_radiation": 974.0,
+    "wbgt": 30.72,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-06T13:00",
+    "temperature": 39.4,
+    "humidity": 27,
+    "wind_speed": 3.11,
+    "solar_radiation": 982.0,
+    "wbgt": 30.89,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-06T14:00",
+    "temperature": 40.5,
+    "humidity": 24,
+    "wind_speed": 3.3,
+    "solar_radiation": 918.0,
+    "wbgt": 30.99,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-06T15:00",
+    "temperature": 41.0,
+    "humidity": 22,
+    "wind_speed": 3.42,
+    "solar_radiation": 796.0,
+    "wbgt": 30.68,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-06T16:00",
+    "temperature": 40.8,
+    "humidity": 21,
+    "wind_speed": 3.72,
+    "solar_radiation": 569.0,
+    "wbgt": 29.85,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-06T17:00",
+    "temperature": 40.3,
+    "humidity": 21,
+    "wind_speed": 3.71,
+    "solar_radiation": 317.0,
+    "wbgt": 29.0,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-06T18:00",
+    "temperature": 39.2,
+    "humidity": 22,
+    "wind_speed": 2.8,
+    "solar_radiation": 124.0,
+    "wbgt": 28.04,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-06T19:00",
+    "temperature": 37.4,
+    "humidity": 24,
+    "wind_speed": 2.7,
+    "solar_radiation": 18.0,
+    "wbgt": 26.87,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-06T20:00",
+    "temperature": 36.0,
+    "humidity": 26,
+    "wind_speed": 3.6,
+    "solar_radiation": 0.0,
+    "wbgt": 26.11,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-06T21:00",
+    "temperature": 34.8,
+    "humidity": 31,
+    "wind_speed": 4.2,
+    "solar_radiation": 0.0,
+    "wbgt": 26.04,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-06T22:00",
+    "temperature": 33.5,
+    "humidity": 39,
+    "wind_speed": 4.01,
+    "solar_radiation": 0.0,
+    "wbgt": 26.24,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-06T23:00",
+    "temperature": 32.2,
+    "humidity": 46,
+    "wind_speed": 3.72,
+    "solar_radiation": 0.0,
+    "wbgt": 26.1,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-07T00:00",
+    "temperature": 31.7,
+    "humidity": 49,
+    "wind_speed": 3.32,
+    "solar_radiation": 0.0,
+    "wbgt": 26.06,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-07T01:00",
+    "temperature": 31.0,
+    "humidity": 54,
+    "wind_speed": 3.01,
+    "solar_radiation": 0.0,
+    "wbgt": 26.06,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-07T02:00",
+    "temperature": 30.2,
+    "humidity": 58,
+    "wind_speed": 2.7,
+    "solar_radiation": 0.0,
+    "wbgt": 25.81,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-07T03:00",
+    "temperature": 29.5,
+    "humidity": 62,
+    "wind_speed": 2.42,
+    "solar_radiation": 0.0,
+    "wbgt": 25.63,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-07T04:00",
+    "temperature": 28.9,
+    "humidity": 66,
+    "wind_speed": 2.47,
+    "solar_radiation": 0.0,
+    "wbgt": 25.5,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-07T05:00",
+    "temperature": 28.4,
+    "humidity": 69,
+    "wind_speed": 2.53,
+    "solar_radiation": 0.0,
+    "wbgt": 25.35,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-07T06:00",
+    "temperature": 28.1,
+    "humidity": 70,
+    "wind_speed": 2.6,
+    "solar_radiation": 7.0,
+    "wbgt": 25.18,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-07T07:00",
+    "temperature": 29.3,
+    "humidity": 64,
+    "wind_speed": 2.91,
+    "solar_radiation": 126.0,
+    "wbgt": 25.88,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-07T08:00",
+    "temperature": 31.2,
+    "humidity": 55,
+    "wind_speed": 3.05,
+    "solar_radiation": 339.0,
+    "wbgt": 26.99,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-07T09:00",
+    "temperature": 33.4,
+    "humidity": 44,
+    "wind_speed": 2.92,
+    "solar_radiation": 560.0,
+    "wbgt": 27.94,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-07T10:00",
+    "temperature": 35.8,
+    "humidity": 34,
+    "wind_speed": 2.87,
+    "solar_radiation": 754.0,
+    "wbgt": 28.82,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-07T11:00",
+    "temperature": 37.9,
+    "humidity": 26,
+    "wind_speed": 3.14,
+    "solar_radiation": 897.0,
+    "wbgt": 29.3,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-07T12:00",
+    "temperature": 39.5,
+    "humidity": 21,
+    "wind_speed": 3.54,
+    "solar_radiation": 981.0,
+    "wbgt": 29.6,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-07T13:00",
+    "temperature": 40.6,
+    "humidity": 19,
+    "wind_speed": 3.89,
+    "solar_radiation": 989.0,
+    "wbgt": 29.95,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-07T14:00",
+    "temperature": 41.2,
+    "humidity": 18,
+    "wind_speed": 4.25,
+    "solar_radiation": 925.0,
+    "wbgt": 30.02,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-07T15:00",
+    "temperature": 41.4,
+    "humidity": 18,
+    "wind_speed": 4.57,
+    "solar_radiation": 795.0,
+    "wbgt": 29.93,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-07T16:00",
+    "temperature": 41.2,
+    "humidity": 18,
+    "wind_speed": 4.83,
+    "solar_radiation": 612.0,
+    "wbgt": 29.43,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-07T17:00",
+    "temperature": 40.7,
+    "humidity": 18,
+    "wind_speed": 4.65,
+    "solar_radiation": 391.0,
+    "wbgt": 28.65,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-07T18:00",
+    "temperature": 39.7,
+    "humidity": 20,
+    "wind_speed": 3.2,
+    "solar_radiation": 173.0,
+    "wbgt": 28.03,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-07T19:00",
+    "temperature": 37.7,
+    "humidity": 22,
+    "wind_speed": 2.22,
+    "solar_radiation": 19.0,
+    "wbgt": 26.68,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-07T20:00",
+    "temperature": 36.2,
+    "humidity": 24,
+    "wind_speed": 2.6,
+    "solar_radiation": 0.0,
+    "wbgt": 25.88,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-07T21:00",
+    "temperature": 35.0,
+    "humidity": 26,
+    "wind_speed": 3.31,
+    "solar_radiation": 0.0,
+    "wbgt": 25.3,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-07T22:00",
+    "temperature": 34.2,
+    "humidity": 28,
+    "wind_speed": 4.0,
+    "solar_radiation": 0.0,
+    "wbgt": 25.01,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-07T23:00",
+    "temperature": 33.4,
+    "humidity": 33,
+    "wind_speed": 4.31,
+    "solar_radiation": 0.0,
+    "wbgt": 25.21,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-08T00:00",
+    "temperature": 32.8,
+    "humidity": 37,
+    "wind_speed": 4.39,
+    "solar_radiation": 0.0,
+    "wbgt": 25.33,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-08T01:00",
+    "temperature": 32.1,
+    "humidity": 41,
+    "wind_speed": 4.33,
+    "solar_radiation": 0.0,
+    "wbgt": 25.31,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-08T02:00",
+    "temperature": 31.5,
+    "humidity": 44,
+    "wind_speed": 4.22,
+    "solar_radiation": 0.0,
+    "wbgt": 25.2,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-08T03:00",
+    "temperature": 30.8,
+    "humidity": 46,
+    "wind_speed": 3.54,
+    "solar_radiation": 0.0,
+    "wbgt": 24.86,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-08T04:00",
+    "temperature": 30.2,
+    "humidity": 48,
+    "wind_speed": 3.5,
+    "solar_radiation": 0.0,
+    "wbgt": 24.58,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-08T05:00",
+    "temperature": 29.6,
+    "humidity": 50,
+    "wind_speed": 3.33,
+    "solar_radiation": 0.0,
+    "wbgt": 24.3,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-08T06:00",
+    "temperature": 29.1,
+    "humidity": 52,
+    "wind_speed": 3.24,
+    "solar_radiation": 7.0,
+    "wbgt": 24.1,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-08T07:00",
+    "temperature": 30.2,
+    "humidity": 49,
+    "wind_speed": 3.72,
+    "solar_radiation": 131.0,
+    "wbgt": 24.94,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-08T08:00",
+    "temperature": 32.1,
+    "humidity": 42,
+    "wind_speed": 4.11,
+    "solar_radiation": 348.0,
+    "wbgt": 26.1,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-08T09:00",
+    "temperature": 34.4,
+    "humidity": 34,
+    "wind_speed": 3.96,
+    "solar_radiation": 571.0,
+    "wbgt": 27.27,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-08T10:00",
+    "temperature": 36.7,
+    "humidity": 27,
+    "wind_speed": 3.76,
+    "solar_radiation": 764.0,
+    "wbgt": 28.28,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-08T11:00",
+    "temperature": 38.6,
+    "humidity": 22,
+    "wind_speed": 3.8,
+    "solar_radiation": 907.0,
+    "wbgt": 28.99,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-08T12:00",
+    "temperature": 39.7,
+    "humidity": 19,
+    "wind_speed": 4.03,
+    "solar_radiation": 985.0,
+    "wbgt": 29.25,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-08T13:00",
+    "temperature": 40.8,
+    "humidity": 17,
+    "wind_speed": 4.39,
+    "solar_radiation": 992.0,
+    "wbgt": 29.56,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-08T14:00",
+    "temperature": 41.5,
+    "humidity": 17,
+    "wind_speed": 4.72,
+    "solar_radiation": 929.0,
+    "wbgt": 29.97,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-08T15:00",
+    "temperature": 41.7,
+    "humidity": 17,
+    "wind_speed": 5.1,
+    "solar_radiation": 799.0,
+    "wbgt": 29.87,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-08T16:00",
+    "temperature": 41.5,
+    "humidity": 17,
+    "wind_speed": 5.02,
+    "solar_radiation": 601.0,
+    "wbgt": 29.36,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-08T17:00",
+    "temperature": 40.9,
+    "humidity": 18,
+    "wind_speed": 4.53,
+    "solar_radiation": 396.0,
+    "wbgt": 28.81,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-08T18:00",
+    "temperature": 39.9,
+    "humidity": 19,
+    "wind_speed": 2.77,
+    "solar_radiation": 168.0,
+    "wbgt": 27.93,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-08T19:00",
+    "temperature": 38.0,
+    "humidity": 21,
+    "wind_speed": 2.08,
+    "solar_radiation": 18.0,
+    "wbgt": 26.69,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-08T20:00",
+    "temperature": 36.5,
+    "humidity": 23,
+    "wind_speed": 2.37,
+    "solar_radiation": 0.0,
+    "wbgt": 25.91,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-08T21:00",
+    "temperature": 35.0,
+    "humidity": 25,
+    "wind_speed": 2.55,
+    "solar_radiation": 0.0,
+    "wbgt": 25.12,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-08T22:00",
+    "temperature": 33.9,
+    "humidity": 29,
+    "wind_speed": 3.1,
+    "solar_radiation": 0.0,
+    "wbgt": 24.97,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-08T23:00",
+    "temperature": 33.0,
+    "humidity": 34,
+    "wind_speed": 3.9,
+    "solar_radiation": 0.0,
+    "wbgt": 25.04,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-09T00:00",
+    "temperature": 32.5,
+    "humidity": 40,
+    "wind_speed": 4.13,
+    "solar_radiation": 0.0,
+    "wbgt": 25.52,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-09T01:00",
+    "temperature": 31.8,
+    "humidity": 45,
+    "wind_speed": 4.15,
+    "solar_radiation": 0.0,
+    "wbgt": 25.6,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-09T02:00",
+    "temperature": 31.2,
+    "humidity": 48,
+    "wind_speed": 4.12,
+    "solar_radiation": 0.0,
+    "wbgt": 25.46,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-09T03:00",
+    "temperature": 30.7,
+    "humidity": 51,
+    "wind_speed": 3.94,
+    "solar_radiation": 0.0,
+    "wbgt": 25.4,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-09T04:00",
+    "temperature": 30.3,
+    "humidity": 52,
+    "wind_speed": 3.76,
+    "solar_radiation": 0.0,
+    "wbgt": 25.16,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-09T05:00",
+    "temperature": 29.7,
+    "humidity": 55,
+    "wind_speed": 3.35,
+    "solar_radiation": 0.0,
+    "wbgt": 24.99,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-09T06:00",
+    "temperature": 29.3,
+    "humidity": 58,
+    "wind_speed": 3.44,
+    "solar_radiation": 7.0,
+    "wbgt": 24.98,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-09T07:00",
+    "temperature": 30.1,
+    "humidity": 57,
+    "wind_speed": 3.98,
+    "solar_radiation": 131.0,
+    "wbgt": 25.82,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-09T08:00",
+    "temperature": 31.8,
+    "humidity": 51,
+    "wind_speed": 3.69,
+    "solar_radiation": 345.0,
+    "wbgt": 27.03,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-09T09:00",
+    "temperature": 34.1,
+    "humidity": 41,
+    "wind_speed": 3.38,
+    "solar_radiation": 568.0,
+    "wbgt": 28.12,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-09T10:00",
+    "temperature": 36.6,
+    "humidity": 31,
+    "wind_speed": 3.16,
+    "solar_radiation": 761.0,
+    "wbgt": 28.96,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-09T11:00",
+    "temperature": 38.8,
+    "humidity": 23,
+    "wind_speed": 3.19,
+    "solar_radiation": 907.0,
+    "wbgt": 29.39,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-09T12:00",
+    "temperature": 39.8,
+    "humidity": 20,
+    "wind_speed": 3.41,
+    "solar_radiation": 986.0,
+    "wbgt": 29.6,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-09T13:00",
+    "temperature": 41.0,
+    "humidity": 17,
+    "wind_speed": 3.54,
+    "solar_radiation": 995.0,
+    "wbgt": 29.74,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-09T14:00",
+    "temperature": 41.6,
+    "humidity": 16,
+    "wind_speed": 3.58,
+    "solar_radiation": 932.0,
+    "wbgt": 29.78,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-09T15:00",
+    "temperature": 41.8,
+    "humidity": 15,
+    "wind_speed": 3.49,
+    "solar_radiation": 803.0,
+    "wbgt": 29.4,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-09T16:00",
+    "temperature": 41.6,
+    "humidity": 15,
+    "wind_speed": 3.53,
+    "solar_radiation": 621.0,
+    "wbgt": 28.91,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-09T17:00",
+    "temperature": 41.1,
+    "humidity": 16,
+    "wind_speed": 3.45,
+    "solar_radiation": 402.0,
+    "wbgt": 28.44,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-09T18:00",
+    "temperature": 40.0,
+    "humidity": 17,
+    "wind_speed": 1.99,
+    "solar_radiation": 178.0,
+    "wbgt": 27.51,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-09T19:00",
+    "temperature": 38.3,
+    "humidity": 19,
+    "wind_speed": 2.61,
+    "solar_radiation": 21.0,
+    "wbgt": 26.43,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-09T20:00",
+    "temperature": 36.6,
+    "humidity": 22,
+    "wind_speed": 2.41,
+    "solar_radiation": 0.0,
+    "wbgt": 25.77,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-09T21:00",
+    "temperature": 35.0,
+    "humidity": 24,
+    "wind_speed": 2.8,
+    "solar_radiation": 0.0,
+    "wbgt": 24.92,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-09T22:00",
+    "temperature": 33.9,
+    "humidity": 25,
+    "wind_speed": 2.8,
+    "solar_radiation": 0.0,
+    "wbgt": 24.23,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-09T23:00",
+    "temperature": 32.8,
+    "humidity": 29,
+    "wind_speed": 3.2,
+    "solar_radiation": 0.0,
+    "wbgt": 24.06,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-10T00:00",
+    "temperature": 32.1,
+    "humidity": 33,
+    "wind_speed": 3.4,
+    "solar_radiation": 0.0,
+    "wbgt": 24.13,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-10T01:00",
+    "temperature": 31.3,
+    "humidity": 39,
+    "wind_speed": 3.42,
+    "solar_radiation": 0.0,
+    "wbgt": 24.35,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-10T02:00",
+    "temperature": 30.6,
+    "humidity": 43,
+    "wind_speed": 3.61,
+    "solar_radiation": 0.0,
+    "wbgt": 24.29,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-10T03:00",
+    "temperature": 30.1,
+    "humidity": 46,
+    "wind_speed": 3.64,
+    "solar_radiation": 0.0,
+    "wbgt": 24.24,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-10T04:00",
+    "temperature": 29.5,
+    "humidity": 48,
+    "wind_speed": 3.4,
+    "solar_radiation": 0.0,
+    "wbgt": 23.96,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-10T05:00",
+    "temperature": 28.8,
+    "humidity": 50,
+    "wind_speed": 3.13,
+    "solar_radiation": 0.0,
+    "wbgt": 23.58,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-10T06:00",
+    "temperature": 28.2,
+    "humidity": 52,
+    "wind_speed": 3.09,
+    "solar_radiation": 8.0,
+    "wbgt": 23.29,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-10T07:00",
+    "temperature": 29.0,
+    "humidity": 50,
+    "wind_speed": 3.5,
+    "solar_radiation": 136.0,
+    "wbgt": 24.0,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-10T08:00",
+    "temperature": 30.7,
+    "humidity": 44,
+    "wind_speed": 3.55,
+    "solar_radiation": 357.0,
+    "wbgt": 25.17,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-10T09:00",
+    "temperature": 33.2,
+    "humidity": 33,
+    "wind_speed": 3.41,
+    "solar_radiation": 584.0,
+    "wbgt": 26.13,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-10T10:00",
+    "temperature": 35.8,
+    "humidity": 24,
+    "wind_speed": 3.42,
+    "solar_radiation": 780.0,
+    "wbgt": 26.98,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-10T11:00",
+    "temperature": 38.0,
+    "humidity": 18,
+    "wind_speed": 3.77,
+    "solar_radiation": 924.0,
+    "wbgt": 27.59,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-10T12:00",
+    "temperature": 39.6,
+    "humidity": 15,
+    "wind_speed": 4.16,
+    "solar_radiation": 1006.0,
+    "wbgt": 28.12,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-10T13:00",
+    "temperature": 40.7,
+    "humidity": 14,
+    "wind_speed": 4.3,
+    "solar_radiation": 1013.0,
+    "wbgt": 28.65,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-10T14:00",
+    "temperature": 41.3,
+    "humidity": 13,
+    "wind_speed": 4.41,
+    "solar_radiation": 948.0,
+    "wbgt": 28.65,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-10T15:00",
+    "temperature": 41.5,
+    "humidity": 12,
+    "wind_speed": 4.52,
+    "solar_radiation": 817.0,
+    "wbgt": 28.23,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-10T16:00",
+    "temperature": 41.3,
+    "humidity": 12,
+    "wind_speed": 4.49,
+    "solar_radiation": 631.0,
+    "wbgt": 27.74,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-10T17:00",
+    "temperature": 40.8,
+    "humidity": 12,
+    "wind_speed": 4.2,
+    "solar_radiation": 410.0,
+    "wbgt": 26.98,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-10T18:00",
+    "temperature": 39.5,
+    "humidity": 13,
+    "wind_speed": 2.41,
+    "solar_radiation": 184.0,
+    "wbgt": 25.98,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-10T19:00",
+    "temperature": 37.2,
+    "humidity": 15,
+    "wind_speed": 2.53,
+    "solar_radiation": 22.0,
+    "wbgt": 24.56,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-10T20:00",
+    "temperature": 35.3,
+    "humidity": 17,
+    "wind_speed": 2.5,
+    "solar_radiation": 0.0,
+    "wbgt": 23.61,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-10T21:00",
+    "temperature": 33.9,
+    "humidity": 19,
+    "wind_speed": 3.16,
+    "solar_radiation": 0.0,
+    "wbgt": 22.99,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-10T22:00",
+    "temperature": 32.9,
+    "humidity": 22,
+    "wind_speed": 3.9,
+    "solar_radiation": 0.0,
+    "wbgt": 22.83,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-10T23:00",
+    "temperature": 31.6,
+    "humidity": 26,
+    "wind_speed": 4.02,
+    "solar_radiation": 0.0,
+    "wbgt": 22.54,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-11T00:00",
+    "temperature": 30.6,
+    "humidity": 32,
+    "wind_speed": 3.83,
+    "solar_radiation": 0.0,
+    "wbgt": 22.71,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-11T01:00",
+    "temperature": 29.5,
+    "humidity": 39,
+    "wind_speed": 3.63,
+    "solar_radiation": 0.0,
+    "wbgt": 22.79,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-11T02:00",
+    "temperature": 28.5,
+    "humidity": 46,
+    "wind_speed": 3.34,
+    "solar_radiation": 0.0,
+    "wbgt": 22.82,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-11T03:00",
+    "temperature": 27.6,
+    "humidity": 53,
+    "wind_speed": 3.08,
+    "solar_radiation": 0.0,
+    "wbgt": 22.84,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-11T04:00",
+    "temperature": 26.8,
+    "humidity": 59,
+    "wind_speed": 3.1,
+    "solar_radiation": 0.0,
+    "wbgt": 22.77,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-11T05:00",
+    "temperature": 26.2,
+    "humidity": 64,
+    "wind_speed": 2.88,
+    "solar_radiation": 0.0,
+    "wbgt": 22.74,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-11T06:00",
+    "temperature": 25.8,
+    "humidity": 68,
+    "wind_speed": 2.75,
+    "solar_radiation": 9.0,
+    "wbgt": 22.79,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-11T07:00",
+    "temperature": 27.2,
+    "humidity": 64,
+    "wind_speed": 3.14,
+    "solar_radiation": 139.0,
+    "wbgt": 23.93,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-11T08:00",
+    "temperature": 29.5,
+    "humidity": 55,
+    "wind_speed": 3.35,
+    "solar_radiation": 360.0,
+    "wbgt": 25.46,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-11T09:00",
+    "temperature": 32.2,
+    "humidity": 44,
+    "wind_speed": 3.31,
+    "solar_radiation": 585.0,
+    "wbgt": 26.91,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-11T10:00",
+    "temperature": 35.0,
+    "humidity": 35,
+    "wind_speed": 3.14,
+    "solar_radiation": 780.0,
+    "wbgt": 28.35,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-11T11:00",
+    "temperature": 37.5,
+    "humidity": 27,
+    "wind_speed": 2.86,
+    "solar_radiation": 923.0,
+    "wbgt": 29.24,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-11T12:00",
+    "temperature": 39.0,
+    "humidity": 24,
+    "wind_speed": 2.6,
+    "solar_radiation": 993.0,
+    "wbgt": 29.95,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-11T13:00",
+    "temperature": 40.4,
+    "humidity": 20,
+    "wind_speed": 2.32,
+    "solar_radiation": 1001.0,
+    "wbgt": 30.11,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-11T14:00",
+    "temperature": 41.2,
+    "humidity": 18,
+    "wind_speed": 2.2,
+    "solar_radiation": 938.0,
+    "wbgt": 30.09,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-11T15:00",
+    "temperature": 41.5,
+    "humidity": 17,
+    "wind_speed": 1.8,
+    "solar_radiation": 809.0,
+    "wbgt": 29.81,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-11T16:00",
+    "temperature": 41.5,
+    "humidity": 16,
+    "wind_speed": 1.9,
+    "solar_radiation": 625.0,
+    "wbgt": 29.18,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-11T17:00",
+    "temperature": 41.1,
+    "humidity": 16,
+    "wind_speed": 2.0,
+    "solar_radiation": 406.0,
+    "wbgt": 28.47,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-11T18:00",
+    "temperature": 40.1,
+    "humidity": 17,
+    "wind_speed": 1.61,
+    "solar_radiation": 182.0,
+    "wbgt": 27.6,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-11T19:00",
+    "temperature": 38.4,
+    "humidity": 19,
+    "wind_speed": 2.5,
+    "solar_radiation": 22.0,
+    "wbgt": 26.51,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-11T20:00",
+    "temperature": 36.5,
+    "humidity": 21,
+    "wind_speed": 2.47,
+    "solar_radiation": 0.0,
+    "wbgt": 25.47,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-11T21:00",
+    "temperature": 34.8,
+    "humidity": 23,
+    "wind_speed": 2.44,
+    "solar_radiation": 0.0,
+    "wbgt": 24.56,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-11T22:00",
+    "temperature": 33.5,
+    "humidity": 25,
+    "wind_speed": 3.3,
+    "solar_radiation": 0.0,
+    "wbgt": 23.9,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-11T23:00",
+    "temperature": 32.2,
+    "humidity": 30,
+    "wind_speed": 3.71,
+    "solar_radiation": 0.0,
+    "wbgt": 23.72,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-12T00:00",
+    "temperature": 31.4,
+    "humidity": 39,
+    "wind_speed": 4.02,
+    "solar_radiation": 0.0,
+    "wbgt": 24.42,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-12T01:00",
+    "temperature": 30.7,
+    "humidity": 44,
+    "wind_speed": 4.1,
+    "solar_radiation": 0.0,
+    "wbgt": 24.5,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-12T02:00",
+    "temperature": 30.1,
+    "humidity": 46,
+    "wind_speed": 4.02,
+    "solar_radiation": 0.0,
+    "wbgt": 24.23,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-12T03:00",
+    "temperature": 29.5,
+    "humidity": 46,
+    "wind_speed": 3.27,
+    "solar_radiation": 0.0,
+    "wbgt": 23.71,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-12T04:00",
+    "temperature": 29.0,
+    "humidity": 47,
+    "wind_speed": 2.66,
+    "solar_radiation": 0.0,
+    "wbgt": 23.4,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-12T05:00",
+    "temperature": 28.4,
+    "humidity": 47,
+    "wind_speed": 2.06,
+    "solar_radiation": 0.0,
+    "wbgt": 22.88,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-12T06:00",
+    "temperature": 27.9,
+    "humidity": 49,
+    "wind_speed": 2.21,
+    "solar_radiation": 9.0,
+    "wbgt": 22.69,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-12T07:00",
+    "temperature": 29.5,
+    "humidity": 45,
+    "wind_speed": 2.84,
+    "solar_radiation": 138.0,
+    "wbgt": 23.85,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-12T08:00",
+    "temperature": 31.7,
+    "humidity": 39,
+    "wind_speed": 3.51,
+    "solar_radiation": 356.0,
+    "wbgt": 25.35,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-12T09:00",
+    "temperature": 34.2,
+    "humidity": 32,
+    "wind_speed": 3.36,
+    "solar_radiation": 578.0,
+    "wbgt": 26.79,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-12T10:00",
+    "temperature": 36.8,
+    "humidity": 26,
+    "wind_speed": 3.2,
+    "solar_radiation": 771.0,
+    "wbgt": 28.18,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-12T11:00",
+    "temperature": 39.3,
+    "humidity": 20,
+    "wind_speed": 3.26,
+    "solar_radiation": 913.0,
+    "wbgt": 29.08,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-12T12:00",
+    "temperature": 41.1,
+    "humidity": 18,
+    "wind_speed": 3.52,
+    "solar_radiation": 980.0,
+    "wbgt": 30.06,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-12T13:00",
+    "temperature": 42.2,
+    "humidity": 17,
+    "wind_speed": 3.57,
+    "solar_radiation": 989.0,
+    "wbgt": 30.63,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-12T14:00",
+    "temperature": 42.7,
+    "humidity": 16,
+    "wind_speed": 3.34,
+    "solar_radiation": 926.0,
+    "wbgt": 30.6,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-12T15:00",
+    "temperature": 42.9,
+    "humidity": 16,
+    "wind_speed": 2.96,
+    "solar_radiation": 800.0,
+    "wbgt": 30.53,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-12T16:00",
+    "temperature": 42.7,
+    "humidity": 16,
+    "wind_speed": 2.89,
+    "solar_radiation": 618.0,
+    "wbgt": 30.05,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-12T17:00",
+    "temperature": 42.3,
+    "humidity": 15,
+    "wind_speed": 2.67,
+    "solar_radiation": 404.0,
+    "wbgt": 29.05,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-12T18:00",
+    "temperature": 41.3,
+    "humidity": 16,
+    "wind_speed": 1.7,
+    "solar_radiation": 180.0,
+    "wbgt": 28.22,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-12T19:00",
+    "temperature": 39.4,
+    "humidity": 19,
+    "wind_speed": 2.4,
+    "solar_radiation": 22.0,
+    "wbgt": 27.28,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-12T20:00",
+    "temperature": 37.3,
+    "humidity": 21,
+    "wind_speed": 2.13,
+    "solar_radiation": 0.0,
+    "wbgt": 26.1,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-12T21:00",
+    "temperature": 35.4,
+    "humidity": 25,
+    "wind_speed": 3.05,
+    "solar_radiation": 0.0,
+    "wbgt": 25.44,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-12T22:00",
+    "temperature": 33.6,
+    "humidity": 33,
+    "wind_speed": 3.62,
+    "solar_radiation": 0.0,
+    "wbgt": 25.39,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-12T23:00",
+    "temperature": 32.5,
+    "humidity": 39,
+    "wind_speed": 3.33,
+    "solar_radiation": 0.0,
+    "wbgt": 25.39,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-13T00:00",
+    "temperature": 32.0,
+    "humidity": 43,
+    "wind_speed": 2.78,
+    "solar_radiation": 0.0,
+    "wbgt": 25.54,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-13T01:00",
+    "temperature": 31.3,
+    "humidity": 44,
+    "wind_speed": 2.67,
+    "solar_radiation": 0.0,
+    "wbgt": 25.06,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-13T02:00",
+    "temperature": 30.5,
+    "humidity": 45,
+    "wind_speed": 2.8,
+    "solar_radiation": 0.0,
+    "wbgt": 24.48,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-13T03:00",
+    "temperature": 29.6,
+    "humidity": 49,
+    "wind_speed": 2.41,
+    "solar_radiation": 0.0,
+    "wbgt": 24.19,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-13T04:00",
+    "temperature": 28.8,
+    "humidity": 55,
+    "wind_speed": 1.9,
+    "solar_radiation": 0.0,
+    "wbgt": 24.19,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-13T05:00",
+    "temperature": 28.2,
+    "humidity": 60,
+    "wind_speed": 1.49,
+    "solar_radiation": 0.0,
+    "wbgt": 24.21,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-13T06:00",
+    "temperature": 27.6,
+    "humidity": 64,
+    "wind_speed": 1.58,
+    "solar_radiation": 9.0,
+    "wbgt": 24.1,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-13T07:00",
+    "temperature": 29.2,
+    "humidity": 61,
+    "wind_speed": 2.14,
+    "solar_radiation": 137.0,
+    "wbgt": 25.49,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-13T08:00",
+    "temperature": 31.1,
+    "humidity": 54,
+    "wind_speed": 2.83,
+    "solar_radiation": 354.0,
+    "wbgt": 26.81,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-13T09:00",
+    "temperature": 33.3,
+    "humidity": 44,
+    "wind_speed": 2.94,
+    "solar_radiation": 573.0,
+    "wbgt": 27.87,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-13T10:00",
+    "temperature": 35.8,
+    "humidity": 35,
+    "wind_speed": 2.9,
+    "solar_radiation": 763.0,
+    "wbgt": 29.0,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-13T11:00",
+    "temperature": 38.4,
+    "humidity": 26,
+    "wind_speed": 3.1,
+    "solar_radiation": 905.0,
+    "wbgt": 29.73,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-13T12:00",
+    "temperature": 40.3,
+    "humidity": 21,
+    "wind_speed": 3.21,
+    "solar_radiation": 985.0,
+    "wbgt": 30.24,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-13T13:00",
+    "temperature": 41.8,
+    "humidity": 18,
+    "wind_speed": 3.41,
+    "solar_radiation": 993.0,
+    "wbgt": 30.62,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-13T14:00",
+    "temperature": 42.7,
+    "humidity": 16,
+    "wind_speed": 3.61,
+    "solar_radiation": 930.0,
+    "wbgt": 30.6,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-13T15:00",
+    "temperature": 43.0,
+    "humidity": 15,
+    "wind_speed": 3.3,
+    "solar_radiation": 769.0,
+    "wbgt": 30.23,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-13T16:00",
+    "temperature": 43.1,
+    "humidity": 14,
+    "wind_speed": 3.41,
+    "solar_radiation": 618.0,
+    "wbgt": 29.71,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-13T17:00",
+    "temperature": 42.6,
+    "humidity": 14,
+    "wind_speed": 3.2,
+    "solar_radiation": 381.0,
+    "wbgt": 28.91,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-13T18:00",
+    "temperature": 41.6,
+    "humidity": 15,
+    "wind_speed": 2.06,
+    "solar_radiation": 176.0,
+    "wbgt": 28.13,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-13T19:00",
+    "temperature": 39.1,
+    "humidity": 18,
+    "wind_speed": 2.34,
+    "solar_radiation": 23.0,
+    "wbgt": 26.8,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-13T20:00",
+    "temperature": 36.8,
+    "humidity": 24,
+    "wind_speed": 3.49,
+    "solar_radiation": 0.0,
+    "wbgt": 26.34,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-13T21:00",
+    "temperature": 34.4,
+    "humidity": 36,
+    "wind_speed": 4.21,
+    "solar_radiation": 0.0,
+    "wbgt": 26.54,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-13T22:00",
+    "temperature": 32.5,
+    "humidity": 51,
+    "wind_speed": 3.92,
+    "solar_radiation": 0.0,
+    "wbgt": 27.03,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-13T23:00",
+    "temperature": 31.3,
+    "humidity": 61,
+    "wind_speed": 3.14,
+    "solar_radiation": 0.0,
+    "wbgt": 27.17,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-14T00:00",
+    "temperature": 31.3,
+    "humidity": 59,
+    "wind_speed": 2.69,
+    "solar_radiation": 0.0,
+    "wbgt": 26.95,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-14T01:00",
+    "temperature": 30.8,
+    "humidity": 54,
+    "wind_speed": 2.5,
+    "solar_radiation": 0.0,
+    "wbgt": 25.89,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-14T02:00",
+    "temperature": 30.1,
+    "humidity": 51,
+    "wind_speed": 2.4,
+    "solar_radiation": 0.0,
+    "wbgt": 24.89,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-14T03:00",
+    "temperature": 29.1,
+    "humidity": 52,
+    "wind_speed": 1.7,
+    "solar_radiation": 0.0,
+    "wbgt": 24.12,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-14T04:00",
+    "temperature": 28.1,
+    "humidity": 56,
+    "wind_speed": 1.64,
+    "solar_radiation": 0.0,
+    "wbgt": 23.67,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-14T05:00",
+    "temperature": 27.3,
+    "humidity": 61,
+    "wind_speed": 1.7,
+    "solar_radiation": 0.0,
+    "wbgt": 23.48,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-14T06:00",
+    "temperature": 26.7,
+    "humidity": 65,
+    "wind_speed": 1.7,
+    "solar_radiation": 9.0,
+    "wbgt": 23.36,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-14T07:00",
+    "temperature": 28.7,
+    "humidity": 60,
+    "wind_speed": 2.1,
+    "solar_radiation": 140.0,
+    "wbgt": 24.92,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-14T08:00",
+    "temperature": 30.5,
+    "humidity": 53,
+    "wind_speed": 2.51,
+    "solar_radiation": 356.0,
+    "wbgt": 26.15,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-14T09:00",
+    "temperature": 32.8,
+    "humidity": 43,
+    "wind_speed": 2.64,
+    "solar_radiation": 576.0,
+    "wbgt": 27.3,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-14T10:00",
+    "temperature": 35.4,
+    "humidity": 34,
+    "wind_speed": 3.05,
+    "solar_radiation": 765.0,
+    "wbgt": 28.5,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-14T11:00",
+    "temperature": 37.8,
+    "humidity": 27,
+    "wind_speed": 3.42,
+    "solar_radiation": 913.0,
+    "wbgt": 29.45,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-14T12:00",
+    "temperature": 40.1,
+    "humidity": 23,
+    "wind_speed": 3.84,
+    "solar_radiation": 982.0,
+    "wbgt": 30.55,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-14T13:00",
+    "temperature": 41.5,
+    "humidity": 20,
+    "wind_speed": 4.32,
+    "solar_radiation": 991.0,
+    "wbgt": 30.91,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-14T14:00",
+    "temperature": 42.4,
+    "humidity": 19,
+    "wind_speed": 4.46,
+    "solar_radiation": 928.0,
+    "wbgt": 31.22,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-14T15:00",
+    "temperature": 42.9,
+    "humidity": 18,
+    "wind_speed": 3.96,
+    "solar_radiation": 799.0,
+    "wbgt": 31.09,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-14T16:00",
+    "temperature": 43.0,
+    "humidity": 16,
+    "wind_speed": 3.84,
+    "solar_radiation": 591.0,
+    "wbgt": 30.2,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-14T17:00",
+    "temperature": 41.9,
+    "humidity": 19,
+    "wind_speed": 4.16,
+    "solar_radiation": 330.0,
+    "wbgt": 29.74,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-14T18:00",
+    "temperature": 39.3,
+    "humidity": 28,
+    "wind_speed": 4.64,
+    "solar_radiation": 163.0,
+    "wbgt": 29.48,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-14T19:00",
+    "temperature": 35.6,
+    "humidity": 42,
+    "wind_speed": 5.32,
+    "solar_radiation": 23.0,
+    "wbgt": 28.54,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-14T20:00",
+    "temperature": 32.8,
+    "humidity": 54,
+    "wind_speed": 4.73,
+    "solar_radiation": 0.0,
+    "wbgt": 27.67,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-14T21:00",
+    "temperature": 31.2,
+    "humidity": 62,
+    "wind_speed": 3.92,
+    "solar_radiation": 0.0,
+    "wbgt": 27.18,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-14T22:00",
+    "temperature": 30.5,
+    "humidity": 66,
+    "wind_speed": 3.08,
+    "solar_radiation": 0.0,
+    "wbgt": 27.0,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-14T23:00",
+    "temperature": 30.2,
+    "humidity": 67,
+    "wind_speed": 1.94,
+    "solar_radiation": 0.0,
+    "wbgt": 26.85,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-15T00:00",
+    "temperature": 30.3,
+    "humidity": 64,
+    "wind_speed": 1.61,
+    "solar_radiation": 0.0,
+    "wbgt": 26.62,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-15T01:00",
+    "temperature": 29.8,
+    "humidity": 63,
+    "wind_speed": 1.66,
+    "solar_radiation": 0.0,
+    "wbgt": 26.04,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-15T02:00",
+    "temperature": 29.1,
+    "humidity": 62,
+    "wind_speed": 1.75,
+    "solar_radiation": 0.0,
+    "wbgt": 25.27,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-15T03:00",
+    "temperature": 28.4,
+    "humidity": 63,
+    "wind_speed": 1.75,
+    "solar_radiation": 0.0,
+    "wbgt": 24.72,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-15T04:00",
+    "temperature": 27.7,
+    "humidity": 64,
+    "wind_speed": 1.66,
+    "solar_radiation": 0.0,
+    "wbgt": 24.18,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-15T05:00",
+    "temperature": 27.1,
+    "humidity": 66,
+    "wind_speed": 1.66,
+    "solar_radiation": 0.0,
+    "wbgt": 23.82,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-15T06:00",
+    "temperature": 26.7,
+    "humidity": 68,
+    "wind_speed": 2.28,
+    "solar_radiation": 10.0,
+    "wbgt": 23.66,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-15T07:00",
+    "temperature": 28.5,
+    "humidity": 62,
+    "wind_speed": 3.0,
+    "solar_radiation": 142.0,
+    "wbgt": 24.94,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-15T08:00",
+    "temperature": 30.3,
+    "humidity": 53,
+    "wind_speed": 3.61,
+    "solar_radiation": 360.0,
+    "wbgt": 25.95,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-15T09:00",
+    "temperature": 32.3,
+    "humidity": 45,
+    "wind_speed": 3.62,
+    "solar_radiation": 583.0,
+    "wbgt": 27.13,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-15T10:00",
+    "temperature": 34.5,
+    "humidity": 37,
+    "wind_speed": 3.8,
+    "solar_radiation": 763.0,
+    "wbgt": 28.2,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-15T11:00",
+    "temperature": 36.6,
+    "humidity": 31,
+    "wind_speed": 3.97,
+    "solar_radiation": 911.0,
+    "wbgt": 29.22,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-15T12:00",
+    "temperature": 38.4,
+    "humidity": 27,
+    "wind_speed": 3.94,
+    "solar_radiation": 985.0,
+    "wbgt": 30.06,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-15T13:00",
+    "temperature": 39.8,
+    "humidity": 24,
+    "wind_speed": 3.91,
+    "solar_radiation": 994.0,
+    "wbgt": 30.56,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-15T14:00",
+    "temperature": 40.8,
+    "humidity": 22,
+    "wind_speed": 3.75,
+    "solar_radiation": 931.0,
+    "wbgt": 30.77,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-15T15:00",
+    "temperature": 41.4,
+    "humidity": 21,
+    "wind_speed": 3.42,
+    "solar_radiation": 804.0,
+    "wbgt": 30.76,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-15T16:00",
+    "temperature": 41.5,
+    "humidity": 20,
+    "wind_speed": 3.28,
+    "solar_radiation": 622.0,
+    "wbgt": 30.25,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-15T17:00",
+    "temperature": 41.3,
+    "humidity": 20,
+    "wind_speed": 3.19,
+    "solar_radiation": 406.0,
+    "wbgt": 29.7,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-15T18:00",
+    "temperature": 39.9,
+    "humidity": 23,
+    "wind_speed": 2.69,
+    "solar_radiation": 184.0,
+    "wbgt": 28.94,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-15T19:00",
+    "temperature": 36.8,
+    "humidity": 32,
+    "wind_speed": 3.7,
+    "solar_radiation": 24.0,
+    "wbgt": 27.95,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-15T20:00",
+    "temperature": 33.7,
+    "humidity": 46,
+    "wind_speed": 4.82,
+    "solar_radiation": 0.0,
+    "wbgt": 27.41,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-15T21:00",
+    "temperature": 31.4,
+    "humidity": 59,
+    "wind_speed": 4.26,
+    "solar_radiation": 0.0,
+    "wbgt": 27.01,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-15T22:00",
+    "temperature": 30.2,
+    "humidity": 68,
+    "wind_speed": 3.18,
+    "solar_radiation": 0.0,
+    "wbgt": 26.94,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-15T23:00",
+    "temperature": 29.6,
+    "humidity": 71,
+    "wind_speed": 2.38,
+    "solar_radiation": 0.0,
+    "wbgt": 26.71,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-16T00:00",
+    "temperature": 29.6,
+    "humidity": 71,
+    "wind_speed": 1.92,
+    "solar_radiation": 0.0,
+    "wbgt": 26.72,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-16T01:00",
+    "temperature": 29.3,
+    "humidity": 72,
+    "wind_speed": 1.8,
+    "solar_radiation": 0.0,
+    "wbgt": 26.55,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-16T02:00",
+    "temperature": 28.8,
+    "humidity": 71,
+    "wind_speed": 2.06,
+    "solar_radiation": 0.0,
+    "wbgt": 25.96,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-16T03:00",
+    "temperature": 28.4,
+    "humidity": 69,
+    "wind_speed": 2.21,
+    "solar_radiation": 0.0,
+    "wbgt": 25.36,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-16T04:00",
+    "temperature": 27.8,
+    "humidity": 70,
+    "wind_speed": 2.12,
+    "solar_radiation": 0.0,
+    "wbgt": 24.9,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-16T05:00",
+    "temperature": 27.2,
+    "humidity": 73,
+    "wind_speed": 1.77,
+    "solar_radiation": 0.0,
+    "wbgt": 24.64,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-16T06:00",
+    "temperature": 27.0,
+    "humidity": 75,
+    "wind_speed": 2.15,
+    "solar_radiation": 10.0,
+    "wbgt": 24.66,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-16T07:00",
+    "temperature": 28.2,
+    "humidity": 71,
+    "wind_speed": 2.73,
+    "solar_radiation": 140.0,
+    "wbgt": 25.63,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-16T08:00",
+    "temperature": 30.0,
+    "humidity": 62,
+    "wind_speed": 2.88,
+    "solar_radiation": 352.0,
+    "wbgt": 26.73,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-16T09:00",
+    "temperature": 32.2,
+    "humidity": 52,
+    "wind_speed": 3.0,
+    "solar_radiation": 564.0,
+    "wbgt": 27.94,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-16T10:00",
+    "temperature": 34.6,
+    "humidity": 42,
+    "wind_speed": 3.11,
+    "solar_radiation": 763.0,
+    "wbgt": 29.07,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-16T11:00",
+    "temperature": 36.8,
+    "humidity": 34,
+    "wind_speed": 3.25,
+    "solar_radiation": 904.0,
+    "wbgt": 29.93,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-16T12:00",
+    "temperature": 38.6,
+    "humidity": 30,
+    "wind_speed": 3.54,
+    "solar_radiation": 981.0,
+    "wbgt": 30.83,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-16T13:00",
+    "temperature": 40.1,
+    "humidity": 25,
+    "wind_speed": 3.75,
+    "solar_radiation": 991.0,
+    "wbgt": 31.02,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-16T14:00",
+    "temperature": 41.2,
+    "humidity": 22,
+    "wind_speed": 3.89,
+    "solar_radiation": 930.0,
+    "wbgt": 31.08,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-16T15:00",
+    "temperature": 41.8,
+    "humidity": 20,
+    "wind_speed": 3.19,
+    "solar_radiation": 804.0,
+    "wbgt": 30.82,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-16T16:00",
+    "temperature": 42.0,
+    "humidity": 19,
+    "wind_speed": 3.33,
+    "solar_radiation": 623.0,
+    "wbgt": 30.37,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-16T17:00",
+    "temperature": 41.7,
+    "humidity": 19,
+    "wind_speed": 3.32,
+    "solar_radiation": 407.0,
+    "wbgt": 29.74,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-16T18:00",
+    "temperature": 40.1,
+    "humidity": 23,
+    "wind_speed": 2.86,
+    "solar_radiation": 185.0,
+    "wbgt": 29.1,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-16T19:00",
+    "temperature": 37.0,
+    "humidity": 32,
+    "wind_speed": 3.57,
+    "solar_radiation": 25.0,
+    "wbgt": 28.12,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-16T20:00",
+    "temperature": 34.2,
+    "humidity": 44,
+    "wind_speed": 4.37,
+    "solar_radiation": 0.0,
+    "wbgt": 27.58,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-16T21:00",
+    "temperature": 32.3,
+    "humidity": 56,
+    "wind_speed": 4.07,
+    "solar_radiation": 0.0,
+    "wbgt": 27.48,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-16T22:00",
+    "temperature": 31.2,
+    "humidity": 63,
+    "wind_speed": 3.5,
+    "solar_radiation": 0.0,
+    "wbgt": 27.31,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-16T23:00",
+    "temperature": 30.6,
+    "humidity": 67,
+    "wind_speed": 2.84,
+    "solar_radiation": 0.0,
+    "wbgt": 27.21,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-17T00:00",
+    "temperature": 30.5,
+    "humidity": 65,
+    "wind_speed": 2.48,
+    "solar_radiation": 0.0,
+    "wbgt": 26.9,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-17T01:00",
+    "temperature": 30.0,
+    "humidity": 64,
+    "wind_speed": 2.33,
+    "solar_radiation": 0.0,
+    "wbgt": 26.32,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-17T02:00",
+    "temperature": 29.3,
+    "humidity": 64,
+    "wind_speed": 2.51,
+    "solar_radiation": 0.0,
+    "wbgt": 25.66,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-17T03:00",
+    "temperature": 28.6,
+    "humidity": 65,
+    "wind_speed": 2.38,
+    "solar_radiation": 0.0,
+    "wbgt": 25.12,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-17T04:00",
+    "temperature": 27.9,
+    "humidity": 67,
+    "wind_speed": 2.57,
+    "solar_radiation": 0.0,
+    "wbgt": 24.67,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-17T05:00",
+    "temperature": 27.2,
+    "humidity": 70,
+    "wind_speed": 2.57,
+    "solar_radiation": 0.0,
+    "wbgt": 24.32,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-17T06:00",
+    "temperature": 26.7,
+    "humidity": 74,
+    "wind_speed": 2.77,
+    "solar_radiation": 10.0,
+    "wbgt": 24.26,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-17T07:00",
+    "temperature": 27.6,
+    "humidity": 73,
+    "wind_speed": 3.13,
+    "solar_radiation": 141.0,
+    "wbgt": 25.25,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-17T08:00",
+    "temperature": 29.4,
+    "humidity": 64,
+    "wind_speed": 3.13,
+    "solar_radiation": 355.0,
+    "wbgt": 26.39,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-17T09:00",
+    "temperature": 31.7,
+    "humidity": 53,
+    "wind_speed": 2.94,
+    "solar_radiation": 579.0,
+    "wbgt": 27.64,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-17T10:00",
+    "temperature": 34.2,
+    "humidity": 43,
+    "wind_speed": 2.75,
+    "solar_radiation": 767.0,
+    "wbgt": 28.88,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-17T11:00",
+    "temperature": 36.6,
+    "humidity": 34,
+    "wind_speed": 2.73,
+    "solar_radiation": 908.0,
+    "wbgt": 29.78,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-17T12:00",
+    "temperature": 38.8,
+    "humidity": 27,
+    "wind_speed": 2.81,
+    "solar_radiation": 988.0,
+    "wbgt": 30.42,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-17T13:00",
+    "temperature": 40.7,
+    "humidity": 21,
+    "wind_speed": 3.11,
+    "solar_radiation": 998.0,
+    "wbgt": 30.58,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-17T14:00",
+    "temperature": 42.0,
+    "humidity": 17,
+    "wind_speed": 3.4,
+    "solar_radiation": 937.0,
+    "wbgt": 30.39,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-17T15:00",
+    "temperature": 42.6,
+    "humidity": 15,
+    "wind_speed": 3.62,
+    "solar_radiation": 810.0,
+    "wbgt": 30.0,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-17T16:00",
+    "temperature": 42.7,
+    "humidity": 14,
+    "wind_speed": 3.94,
+    "solar_radiation": 629.0,
+    "wbgt": 29.42,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-17T17:00",
+    "temperature": 42.2,
+    "humidity": 13,
+    "wind_speed": 3.94,
+    "solar_radiation": 412.0,
+    "wbgt": 28.33,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-17T18:00",
+    "temperature": 41.1,
+    "humidity": 14,
+    "wind_speed": 2.55,
+    "solar_radiation": 189.0,
+    "wbgt": 27.46,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-17T19:00",
+    "temperature": 39.0,
+    "humidity": 16,
+    "wind_speed": 2.4,
+    "solar_radiation": 26.0,
+    "wbgt": 26.19,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-17T20:00",
+    "temperature": 37.1,
+    "humidity": 18,
+    "wind_speed": 2.63,
+    "solar_radiation": 0.0,
+    "wbgt": 25.22,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-17T21:00",
+    "temperature": 35.5,
+    "humidity": 21,
+    "wind_speed": 3.3,
+    "solar_radiation": 0.0,
+    "wbgt": 24.67,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-17T22:00",
+    "temperature": 34.2,
+    "humidity": 28,
+    "wind_speed": 3.81,
+    "solar_radiation": 0.0,
+    "wbgt": 25.02,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-17T23:00",
+    "temperature": 32.8,
+    "humidity": 36,
+    "wind_speed": 3.61,
+    "solar_radiation": 0.0,
+    "wbgt": 25.19,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-18T00:00",
+    "temperature": 32.0,
+    "humidity": 40,
+    "wind_speed": 3.21,
+    "solar_radiation": 0.0,
+    "wbgt": 25.1,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-18T01:00",
+    "temperature": 30.9,
+    "humidity": 45,
+    "wind_speed": 2.9,
+    "solar_radiation": 0.0,
+    "wbgt": 24.83,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-18T02:00",
+    "temperature": 29.9,
+    "humidity": 49,
+    "wind_speed": 2.81,
+    "solar_radiation": 0.0,
+    "wbgt": 24.45,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-18T03:00",
+    "temperature": 29.0,
+    "humidity": 54,
+    "wind_speed": 2.21,
+    "solar_radiation": 0.0,
+    "wbgt": 24.25,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-18T04:00",
+    "temperature": 28.1,
+    "humidity": 59,
+    "wind_speed": 2.42,
+    "solar_radiation": 0.0,
+    "wbgt": 23.99,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-18T05:00",
+    "temperature": 27.2,
+    "humidity": 64,
+    "wind_speed": 2.44,
+    "solar_radiation": 0.0,
+    "wbgt": 23.69,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-18T06:00",
+    "temperature": 26.6,
+    "humidity": 68,
+    "wind_speed": 2.78,
+    "solar_radiation": 11.0,
+    "wbgt": 23.56,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-18T07:00",
+    "temperature": 27.8,
+    "humidity": 65,
+    "wind_speed": 3.41,
+    "solar_radiation": 146.0,
+    "wbgt": 24.61,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-18T08:00",
+    "temperature": 30.0,
+    "humidity": 55,
+    "wind_speed": 3.68,
+    "solar_radiation": 366.0,
+    "wbgt": 25.93,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-18T09:00",
+    "temperature": 32.8,
+    "humidity": 44,
+    "wind_speed": 3.54,
+    "solar_radiation": 589.0,
+    "wbgt": 27.45,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-18T10:00",
+    "temperature": 35.7,
+    "humidity": 34,
+    "wind_speed": 3.33,
+    "solar_radiation": 781.0,
+    "wbgt": 28.77,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-18T11:00",
+    "temperature": 38.4,
+    "humidity": 26,
+    "wind_speed": 3.44,
+    "solar_radiation": 922.0,
+    "wbgt": 29.75,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-18T12:00",
+    "temperature": 40.8,
+    "humidity": 18,
+    "wind_speed": 3.5,
+    "solar_radiation": 1000.0,
+    "wbgt": 29.87,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-18T13:00",
+    "temperature": 42.4,
+    "humidity": 14,
+    "wind_speed": 3.85,
+    "solar_radiation": 1007.0,
+    "wbgt": 29.9,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-18T14:00",
+    "temperature": 43.1,
+    "humidity": 12,
+    "wind_speed": 4.2,
+    "solar_radiation": 944.0,
+    "wbgt": 29.62,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-18T15:00",
+    "temperature": 43.2,
+    "humidity": 11,
+    "wind_speed": 4.07,
+    "solar_radiation": 817.0,
+    "wbgt": 29.11,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-18T16:00",
+    "temperature": 43.0,
+    "humidity": 10,
+    "wind_speed": 4.16,
+    "solar_radiation": 635.0,
+    "wbgt": 28.27,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-18T17:00",
+    "temperature": 42.4,
+    "humidity": 10,
+    "wind_speed": 4.02,
+    "solar_radiation": 417.0,
+    "wbgt": 27.44,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-18T18:00",
+    "temperature": 41.2,
+    "humidity": 11,
+    "wind_speed": 2.51,
+    "solar_radiation": 192.0,
+    "wbgt": 26.57,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-18T19:00",
+    "temperature": 39.1,
+    "humidity": 13,
+    "wind_speed": 2.4,
+    "solar_radiation": 26.0,
+    "wbgt": 25.4,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-18T20:00",
+    "temperature": 37.1,
+    "humidity": 14,
+    "wind_speed": 2.55,
+    "solar_radiation": 0.0,
+    "wbgt": 24.17,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-18T21:00",
+    "temperature": 35.3,
+    "humidity": 16,
+    "wind_speed": 2.92,
+    "solar_radiation": 0.0,
+    "wbgt": 23.36,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-18T22:00",
+    "temperature": 34.0,
+    "humidity": 18,
+    "wind_speed": 3.44,
+    "solar_radiation": 0.0,
+    "wbgt": 22.84,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-18T23:00",
+    "temperature": 32.9,
+    "humidity": 22,
+    "wind_speed": 3.92,
+    "solar_radiation": 0.0,
+    "wbgt": 22.83,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-19T00:00",
+    "temperature": 32.3,
+    "humidity": 30,
+    "wind_speed": 4.25,
+    "solar_radiation": 0.0,
+    "wbgt": 23.79,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-19T01:00",
+    "temperature": 31.4,
+    "humidity": 38,
+    "wind_speed": 3.94,
+    "solar_radiation": 0.0,
+    "wbgt": 24.28,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-19T02:00",
+    "temperature": 30.6,
+    "humidity": 45,
+    "wind_speed": 3.49,
+    "solar_radiation": 0.0,
+    "wbgt": 24.55,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-19T03:00",
+    "temperature": 30.0,
+    "humidity": 51,
+    "wind_speed": 3.13,
+    "solar_radiation": 0.0,
+    "wbgt": 24.78,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-19T04:00",
+    "temperature": 29.5,
+    "humidity": 55,
+    "wind_speed": 3.0,
+    "solar_radiation": 0.0,
+    "wbgt": 24.81,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-19T05:00",
+    "temperature": 29.0,
+    "humidity": 58,
+    "wind_speed": 3.11,
+    "solar_radiation": 0.0,
+    "wbgt": 24.69,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-19T06:00",
+    "temperature": 28.9,
+    "humidity": 59,
+    "wind_speed": 3.5,
+    "solar_radiation": 11.0,
+    "wbgt": 24.73,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-19T07:00",
+    "temperature": 30.6,
+    "humidity": 55,
+    "wind_speed": 4.05,
+    "solar_radiation": 144.0,
+    "wbgt": 26.06,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-19T08:00",
+    "temperature": 33.0,
+    "humidity": 47,
+    "wind_speed": 4.53,
+    "solar_radiation": 359.0,
+    "wbgt": 27.59,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-19T09:00",
+    "temperature": 35.7,
+    "humidity": 38,
+    "wind_speed": 4.53,
+    "solar_radiation": 575.0,
+    "wbgt": 29.03,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-19T10:00",
+    "temperature": 38.6,
+    "humidity": 30,
+    "wind_speed": 4.6,
+    "solar_radiation": 763.0,
+    "wbgt": 30.41,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-19T11:00",
+    "temperature": 40.8,
+    "humidity": 24,
+    "wind_speed": 4.74,
+    "solar_radiation": 901.0,
+    "wbgt": 31.17,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-19T12:00",
+    "temperature": 41.9,
+    "humidity": 19,
+    "wind_speed": 4.53,
+    "solar_radiation": 982.0,
+    "wbgt": 30.93,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-19T13:00",
+    "temperature": 42.9,
+    "humidity": 17,
+    "wind_speed": 4.46,
+    "solar_radiation": 989.0,
+    "wbgt": 31.14,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-19T14:00",
+    "temperature": 43.4,
+    "humidity": 17,
+    "wind_speed": 4.24,
+    "solar_radiation": 925.0,
+    "wbgt": 31.41,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-19T15:00",
+    "temperature": 43.6,
+    "humidity": 16,
+    "wind_speed": 4.06,
+    "solar_radiation": 797.0,
+    "wbgt": 31.03,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-19T16:00",
+    "temperature": 43.5,
+    "humidity": 16,
+    "wind_speed": 3.92,
+    "solar_radiation": 618.0,
+    "wbgt": 30.62,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-19T17:00",
+    "temperature": 42.9,
+    "humidity": 16,
+    "wind_speed": 3.69,
+    "solar_radiation": 404.0,
+    "wbgt": 29.78,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-19T18:00",
+    "temperature": 42.0,
+    "humidity": 17,
+    "wind_speed": 2.76,
+    "solar_radiation": 186.0,
+    "wbgt": 29.02,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-19T19:00",
+    "temperature": 39.9,
+    "humidity": 19,
+    "wind_speed": 2.33,
+    "solar_radiation": 26.0,
+    "wbgt": 27.68,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-19T20:00",
+    "temperature": 38.1,
+    "humidity": 21,
+    "wind_speed": 2.42,
+    "solar_radiation": 0.0,
+    "wbgt": 26.72,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-19T21:00",
+    "temperature": 36.8,
+    "humidity": 22,
+    "wind_speed": 2.44,
+    "solar_radiation": 0.0,
+    "wbgt": 25.93,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-19T22:00",
+    "temperature": 35.5,
+    "humidity": 23,
+    "wind_speed": 2.86,
+    "solar_radiation": 0.0,
+    "wbgt": 25.11,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-19T23:00",
+    "temperature": 34.6,
+    "humidity": 24,
+    "wind_speed": 4.11,
+    "solar_radiation": 0.0,
+    "wbgt": 24.57,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-20T00:00",
+    "temperature": 34.2,
+    "humidity": 30,
+    "wind_speed": 5.22,
+    "solar_radiation": 0.0,
+    "wbgt": 25.35,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-20T01:00",
+    "temperature": 32.7,
+    "humidity": 41,
+    "wind_speed": 5.22,
+    "solar_radiation": 0.0,
+    "wbgt": 25.81,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-20T02:00",
+    "temperature": 31.8,
+    "humidity": 47,
+    "wind_speed": 5.06,
+    "solar_radiation": 0.0,
+    "wbgt": 25.85,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-20T03:00",
+    "temperature": 31.3,
+    "humidity": 50,
+    "wind_speed": 4.88,
+    "solar_radiation": 0.0,
+    "wbgt": 25.79,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-20T04:00",
+    "temperature": 30.9,
+    "humidity": 51,
+    "wind_speed": 4.53,
+    "solar_radiation": 0.0,
+    "wbgt": 25.57,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-20T05:00",
+    "temperature": 30.4,
+    "humidity": 52,
+    "wind_speed": 3.77,
+    "solar_radiation": 0.0,
+    "wbgt": 25.25,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-20T06:00",
+    "temperature": 30.1,
+    "humidity": 54,
+    "wind_speed": 3.67,
+    "solar_radiation": 11.0,
+    "wbgt": 25.25,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-20T07:00",
+    "temperature": 31.3,
+    "humidity": 51,
+    "wind_speed": 4.27,
+    "solar_radiation": 141.0,
+    "wbgt": 26.19,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-20T08:00",
+    "temperature": 33.2,
+    "humidity": 46,
+    "wind_speed": 4.94,
+    "solar_radiation": 351.0,
+    "wbgt": 27.61,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-20T09:00",
+    "temperature": 35.6,
+    "humidity": 40,
+    "wind_speed": 5.02,
+    "solar_radiation": 565.0,
+    "wbgt": 29.23,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-20T10:00",
+    "temperature": 38.2,
+    "humidity": 33,
+    "wind_speed": 4.8,
+    "solar_radiation": 752.0,
+    "wbgt": 30.62,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-20T11:00",
+    "temperature": 40.8,
+    "humidity": 27,
+    "wind_speed": 4.55,
+    "solar_radiation": 891.0,
+    "wbgt": 31.83,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-20T12:00",
+    "temperature": 42.2,
+    "humidity": 24,
+    "wind_speed": 4.31,
+    "solar_radiation": 942.0,
+    "wbgt": 32.37,
+    "risk": "Extreme"
+  },
+  {
+    "time": "2010-05-20T13:00",
+    "temperature": 43.7,
+    "humidity": 21,
+    "wind_speed": 4.11,
+    "solar_radiation": 971.0,
+    "wbgt": 32.85,
+    "risk": "Extreme"
+  },
+  {
+    "time": "2010-05-20T14:00",
+    "temperature": 44.6,
+    "humidity": 18,
+    "wind_speed": 3.83,
+    "solar_radiation": 869.0,
+    "wbgt": 32.52,
+    "risk": "Extreme"
+  },
+  {
+    "time": "2010-05-20T15:00",
+    "temperature": 45.1,
+    "humidity": 16,
+    "wind_speed": 3.11,
+    "solar_radiation": 773.0,
+    "wbgt": 32.13,
+    "risk": "Extreme"
+  },
+  {
+    "time": "2010-05-20T16:00",
+    "temperature": 45.1,
+    "humidity": 15,
+    "wind_speed": 3.08,
+    "solar_radiation": 603.0,
+    "wbgt": 31.49,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-20T17:00",
+    "temperature": 44.8,
+    "humidity": 14,
+    "wind_speed": 3.26,
+    "solar_radiation": 402.0,
+    "wbgt": 30.56,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-20T18:00",
+    "temperature": 43.8,
+    "humidity": 14,
+    "wind_speed": 2.2,
+    "solar_radiation": 181.0,
+    "wbgt": 29.44,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-20T19:00",
+    "temperature": 41.5,
+    "humidity": 16,
+    "wind_speed": 2.21,
+    "solar_radiation": 26.0,
+    "wbgt": 28.07,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-20T20:00",
+    "temperature": 39.7,
+    "humidity": 18,
+    "wind_speed": 2.24,
+    "solar_radiation": 0.0,
+    "wbgt": 27.22,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-20T21:00",
+    "temperature": 38.2,
+    "humidity": 19,
+    "wind_speed": 2.62,
+    "solar_radiation": 0.0,
+    "wbgt": 26.31,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-20T22:00",
+    "temperature": 37.0,
+    "humidity": 20,
+    "wind_speed": 3.7,
+    "solar_radiation": 0.0,
+    "wbgt": 25.6,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-20T23:00",
+    "temperature": 35.6,
+    "humidity": 28,
+    "wind_speed": 4.84,
+    "solar_radiation": 0.0,
+    "wbgt": 26.14,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-21T00:00",
+    "temperature": 34.4,
+    "humidity": 40,
+    "wind_speed": 5.32,
+    "solar_radiation": 0.0,
+    "wbgt": 27.14,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-21T01:00",
+    "temperature": 33.2,
+    "humidity": 48,
+    "wind_speed": 5.37,
+    "solar_radiation": 0.0,
+    "wbgt": 27.23,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-21T02:00",
+    "temperature": 32.5,
+    "humidity": 51,
+    "wind_speed": 5.24,
+    "solar_radiation": 0.0,
+    "wbgt": 27.0,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-21T03:00",
+    "temperature": 32.0,
+    "humidity": 52,
+    "wind_speed": 3.94,
+    "solar_radiation": 0.0,
+    "wbgt": 26.7,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-21T04:00",
+    "temperature": 31.5,
+    "humidity": 52,
+    "wind_speed": 3.31,
+    "solar_radiation": 0.0,
+    "wbgt": 26.26,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-21T05:00",
+    "temperature": 31.0,
+    "humidity": 53,
+    "wind_speed": 2.82,
+    "solar_radiation": 0.0,
+    "wbgt": 25.94,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-21T06:00",
+    "temperature": 30.7,
+    "humidity": 54,
+    "wind_speed": 2.78,
+    "solar_radiation": 11.0,
+    "wbgt": 25.81,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-21T07:00",
+    "temperature": 31.8,
+    "humidity": 50,
+    "wind_speed": 3.33,
+    "solar_radiation": 142.0,
+    "wbgt": 26.54,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-21T08:00",
+    "temperature": 33.6,
+    "humidity": 45,
+    "wind_speed": 3.78,
+    "solar_radiation": 353.0,
+    "wbgt": 27.86,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-21T09:00",
+    "temperature": 35.9,
+    "humidity": 39,
+    "wind_speed": 3.64,
+    "solar_radiation": 569.0,
+    "wbgt": 29.37,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-21T10:00",
+    "temperature": 38.2,
+    "humidity": 32,
+    "wind_speed": 3.55,
+    "solar_radiation": 755.0,
+    "wbgt": 30.47,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-21T11:00",
+    "temperature": 40.6,
+    "humidity": 27,
+    "wind_speed": 3.85,
+    "solar_radiation": 893.0,
+    "wbgt": 31.69,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-21T12:00",
+    "temperature": 42.6,
+    "humidity": 22,
+    "wind_speed": 4.25,
+    "solar_radiation": 974.0,
+    "wbgt": 32.25,
+    "risk": "Extreme"
+  },
+  {
+    "time": "2010-05-21T13:00",
+    "temperature": 44.1,
+    "humidity": 18,
+    "wind_speed": 4.41,
+    "solar_radiation": 983.0,
+    "wbgt": 32.34,
+    "risk": "Extreme"
+  },
+  {
+    "time": "2010-05-21T14:00",
+    "temperature": 45.1,
+    "humidity": 16,
+    "wind_speed": 4.22,
+    "solar_radiation": 924.0,
+    "wbgt": 32.38,
+    "risk": "Extreme"
+  },
+  {
+    "time": "2010-05-21T15:00",
+    "temperature": 45.3,
+    "humidity": 14,
+    "wind_speed": 4.17,
+    "solar_radiation": 704.0,
+    "wbgt": 31.47,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-21T16:00",
+    "temperature": 45.4,
+    "humidity": 14,
+    "wind_speed": 4.1,
+    "solar_radiation": 593.0,
+    "wbgt": 31.34,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-21T17:00",
+    "temperature": 45.0,
+    "humidity": 13,
+    "wind_speed": 3.96,
+    "solar_radiation": 390.0,
+    "wbgt": 30.33,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-21T18:00",
+    "temperature": 44.0,
+    "humidity": 14,
+    "wind_speed": 2.66,
+    "solar_radiation": 188.0,
+    "wbgt": 29.6,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-21T19:00",
+    "temperature": 41.7,
+    "humidity": 16,
+    "wind_speed": 2.31,
+    "solar_radiation": 27.0,
+    "wbgt": 28.22,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-21T20:00",
+    "temperature": 39.4,
+    "humidity": 19,
+    "wind_speed": 2.2,
+    "solar_radiation": 0.0,
+    "wbgt": 27.25,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-21T21:00",
+    "temperature": 37.0,
+    "humidity": 26,
+    "wind_speed": 2.69,
+    "solar_radiation": 0.0,
+    "wbgt": 26.94,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-21T22:00",
+    "temperature": 35.2,
+    "humidity": 38,
+    "wind_speed": 3.75,
+    "solar_radiation": 0.0,
+    "wbgt": 27.56,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-21T23:00",
+    "temperature": 34.2,
+    "humidity": 43,
+    "wind_speed": 3.96,
+    "solar_radiation": 0.0,
+    "wbgt": 27.45,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-22T00:00",
+    "temperature": 33.4,
+    "humidity": 47,
+    "wind_speed": 3.83,
+    "solar_radiation": 0.0,
+    "wbgt": 27.31,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-22T01:00",
+    "temperature": 32.9,
+    "humidity": 47,
+    "wind_speed": 3.77,
+    "solar_radiation": 0.0,
+    "wbgt": 26.86,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-22T02:00",
+    "temperature": 32.3,
+    "humidity": 49,
+    "wind_speed": 3.88,
+    "solar_radiation": 0.0,
+    "wbgt": 26.59,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-22T03:00",
+    "temperature": 31.6,
+    "humidity": 53,
+    "wind_speed": 3.5,
+    "solar_radiation": 0.0,
+    "wbgt": 26.47,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-22T04:00",
+    "temperature": 30.8,
+    "humidity": 58,
+    "wind_speed": 3.31,
+    "solar_radiation": 0.0,
+    "wbgt": 26.35,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-22T05:00",
+    "temperature": 30.1,
+    "humidity": 63,
+    "wind_speed": 2.82,
+    "solar_radiation": 0.0,
+    "wbgt": 26.29,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-22T06:00",
+    "temperature": 29.7,
+    "humidity": 66,
+    "wind_speed": 2.62,
+    "solar_radiation": 11.0,
+    "wbgt": 26.28,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-22T07:00",
+    "temperature": 30.6,
+    "humidity": 64,
+    "wind_speed": 2.94,
+    "solar_radiation": 143.0,
+    "wbgt": 27.13,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-22T08:00",
+    "temperature": 32.3,
+    "humidity": 57,
+    "wind_speed": 3.06,
+    "solar_radiation": 342.0,
+    "wbgt": 28.25,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-22T09:00",
+    "temperature": 34.6,
+    "humidity": 48,
+    "wind_speed": 3.16,
+    "solar_radiation": 568.0,
+    "wbgt": 29.58,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-22T10:00",
+    "temperature": 37.0,
+    "humidity": 39,
+    "wind_speed": 3.24,
+    "solar_radiation": 753.0,
+    "wbgt": 30.67,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-22T11:00",
+    "temperature": 39.2,
+    "humidity": 33,
+    "wind_speed": 3.35,
+    "solar_radiation": 890.0,
+    "wbgt": 31.75,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-22T12:00",
+    "temperature": 41.3,
+    "humidity": 26,
+    "wind_speed": 3.55,
+    "solar_radiation": 968.0,
+    "wbgt": 32.18,
+    "risk": "Extreme"
+  },
+  {
+    "time": "2010-05-22T13:00",
+    "temperature": 42.9,
+    "humidity": 22,
+    "wind_speed": 3.77,
+    "solar_radiation": 977.0,
+    "wbgt": 32.51,
+    "risk": "Extreme"
+  },
+  {
+    "time": "2010-05-22T14:00",
+    "temperature": 44.1,
+    "humidity": 19,
+    "wind_speed": 4.1,
+    "solar_radiation": 917.0,
+    "wbgt": 32.51,
+    "risk": "Extreme"
+  },
+  {
+    "time": "2010-05-22T15:00",
+    "temperature": 44.5,
+    "humidity": 17,
+    "wind_speed": 3.68,
+    "solar_radiation": 784.0,
+    "wbgt": 31.99,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-22T16:00",
+    "temperature": 44.6,
+    "humidity": 16,
+    "wind_speed": 3.76,
+    "solar_radiation": 609.0,
+    "wbgt": 31.44,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-22T17:00",
+    "temperature": 44.3,
+    "humidity": 16,
+    "wind_speed": 3.67,
+    "solar_radiation": 400.0,
+    "wbgt": 30.83,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-22T18:00",
+    "temperature": 43.4,
+    "humidity": 16,
+    "wind_speed": 2.6,
+    "solar_radiation": 166.0,
+    "wbgt": 29.75,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-22T19:00",
+    "temperature": 41.4,
+    "humidity": 18,
+    "wind_speed": 1.9,
+    "solar_radiation": 25.0,
+    "wbgt": 28.57,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-22T20:00",
+    "temperature": 39.1,
+    "humidity": 22,
+    "wind_speed": 3.05,
+    "solar_radiation": 0.0,
+    "wbgt": 27.73,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-22T21:00",
+    "temperature": 36.8,
+    "humidity": 32,
+    "wind_speed": 4.19,
+    "solar_radiation": 0.0,
+    "wbgt": 27.89,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-22T22:00",
+    "temperature": 35.1,
+    "humidity": 42,
+    "wind_speed": 4.1,
+    "solar_radiation": 0.0,
+    "wbgt": 28.08,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-22T23:00",
+    "temperature": 34.0,
+    "humidity": 45,
+    "wind_speed": 3.55,
+    "solar_radiation": 0.0,
+    "wbgt": 27.57,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-23T00:00",
+    "temperature": 33.1,
+    "humidity": 51,
+    "wind_speed": 3.14,
+    "solar_radiation": 0.0,
+    "wbgt": 27.59,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-23T01:00",
+    "temperature": 32.3,
+    "humidity": 50,
+    "wind_speed": 3.04,
+    "solar_radiation": 0.0,
+    "wbgt": 26.74,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-23T02:00",
+    "temperature": 31.5,
+    "humidity": 51,
+    "wind_speed": 3.21,
+    "solar_radiation": 0.0,
+    "wbgt": 26.14,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-23T03:00",
+    "temperature": 30.7,
+    "humidity": 56,
+    "wind_speed": 3.23,
+    "solar_radiation": 0.0,
+    "wbgt": 26.02,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-23T04:00",
+    "temperature": 29.7,
+    "humidity": 63,
+    "wind_speed": 2.96,
+    "solar_radiation": 0.0,
+    "wbgt": 25.91,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-23T05:00",
+    "temperature": 28.9,
+    "humidity": 70,
+    "wind_speed": 2.6,
+    "solar_radiation": 0.0,
+    "wbgt": 25.93,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-23T06:00",
+    "temperature": 28.4,
+    "humidity": 74,
+    "wind_speed": 2.6,
+    "solar_radiation": 12.0,
+    "wbgt": 25.9,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-23T07:00",
+    "temperature": 29.2,
+    "humidity": 72,
+    "wind_speed": 3.26,
+    "solar_radiation": 142.0,
+    "wbgt": 26.68,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-23T08:00",
+    "temperature": 30.9,
+    "humidity": 63,
+    "wind_speed": 3.35,
+    "solar_radiation": 350.0,
+    "wbgt": 27.67,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-23T09:00",
+    "temperature": 33.1,
+    "humidity": 53,
+    "wind_speed": 3.24,
+    "solar_radiation": 567.0,
+    "wbgt": 28.89,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-23T10:00",
+    "temperature": 35.5,
+    "humidity": 43,
+    "wind_speed": 3.34,
+    "solar_radiation": 753.0,
+    "wbgt": 29.99,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-23T11:00",
+    "temperature": 38.0,
+    "humidity": 35,
+    "wind_speed": 3.35,
+    "solar_radiation": 893.0,
+    "wbgt": 31.1,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-23T12:00",
+    "temperature": 40.2,
+    "humidity": 28,
+    "wind_speed": 3.52,
+    "solar_radiation": 972.0,
+    "wbgt": 31.73,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-23T13:00",
+    "temperature": 42.0,
+    "humidity": 23,
+    "wind_speed": 3.81,
+    "solar_radiation": 981.0,
+    "wbgt": 32.05,
+    "risk": "Extreme"
+  },
+  {
+    "time": "2010-05-23T14:00",
+    "temperature": 43.5,
+    "humidity": 19,
+    "wind_speed": 4.2,
+    "solar_radiation": 922.0,
+    "wbgt": 32.06,
+    "risk": "Extreme"
+  },
+  {
+    "time": "2010-05-23T15:00",
+    "temperature": 44.2,
+    "humidity": 16,
+    "wind_speed": 4.34,
+    "solar_radiation": 797.0,
+    "wbgt": 31.47,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-23T16:00",
+    "temperature": 44.5,
+    "humidity": 15,
+    "wind_speed": 4.59,
+    "solar_radiation": 620.0,
+    "wbgt": 31.05,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-23T17:00",
+    "temperature": 44.1,
+    "humidity": 14,
+    "wind_speed": 4.81,
+    "solar_radiation": 408.0,
+    "wbgt": 30.03,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-23T18:00",
+    "temperature": 43.2,
+    "humidity": 15,
+    "wind_speed": 3.85,
+    "solar_radiation": 190.0,
+    "wbgt": 29.3,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-23T19:00",
+    "temperature": 40.8,
+    "humidity": 18,
+    "wind_speed": 3.45,
+    "solar_radiation": 28.0,
+    "wbgt": 28.08,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-23T20:00",
+    "temperature": 38.4,
+    "humidity": 25,
+    "wind_speed": 4.47,
+    "solar_radiation": 0.0,
+    "wbgt": 27.82,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-23T21:00",
+    "temperature": 36.1,
+    "humidity": 36,
+    "wind_speed": 4.48,
+    "solar_radiation": 0.0,
+    "wbgt": 27.99,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-23T22:00",
+    "temperature": 34.2,
+    "humidity": 46,
+    "wind_speed": 3.92,
+    "solar_radiation": 0.0,
+    "wbgt": 27.88,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-23T23:00",
+    "temperature": 32.7,
+    "humidity": 54,
+    "wind_speed": 3.58,
+    "solar_radiation": 0.0,
+    "wbgt": 27.6,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-24T00:00",
+    "temperature": 32.6,
+    "humidity": 49,
+    "wind_speed": 3.52,
+    "solar_radiation": 0.0,
+    "wbgt": 26.86,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-24T01:00",
+    "temperature": 31.8,
+    "humidity": 50,
+    "wind_speed": 3.7,
+    "solar_radiation": 0.0,
+    "wbgt": 26.27,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-24T02:00",
+    "temperature": 30.7,
+    "humidity": 54,
+    "wind_speed": 3.62,
+    "solar_radiation": 0.0,
+    "wbgt": 25.77,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-24T03:00",
+    "temperature": 29.6,
+    "humidity": 59,
+    "wind_speed": 3.54,
+    "solar_radiation": 0.0,
+    "wbgt": 25.35,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-24T04:00",
+    "temperature": 28.6,
+    "humidity": 65,
+    "wind_speed": 3.13,
+    "solar_radiation": 0.0,
+    "wbgt": 25.1,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-24T05:00",
+    "temperature": 27.8,
+    "humidity": 71,
+    "wind_speed": 2.98,
+    "solar_radiation": 0.0,
+    "wbgt": 24.98,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-24T06:00",
+    "temperature": 27.4,
+    "humidity": 76,
+    "wind_speed": 3.0,
+    "solar_radiation": 12.0,
+    "wbgt": 25.14,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-24T07:00",
+    "temperature": 28.3,
+    "humidity": 75,
+    "wind_speed": 4.0,
+    "solar_radiation": 142.0,
+    "wbgt": 26.12,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-24T08:00",
+    "temperature": 30.0,
+    "humidity": 68,
+    "wind_speed": 4.26,
+    "solar_radiation": 313.0,
+    "wbgt": 27.3,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-24T09:00",
+    "temperature": 32.4,
+    "humidity": 56,
+    "wind_speed": 4.44,
+    "solar_radiation": 561.0,
+    "wbgt": 28.59,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-24T10:00",
+    "temperature": 35.0,
+    "humidity": 45,
+    "wind_speed": 4.63,
+    "solar_radiation": 749.0,
+    "wbgt": 29.81,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-24T11:00",
+    "temperature": 37.7,
+    "humidity": 35,
+    "wind_speed": 4.71,
+    "solar_radiation": 895.0,
+    "wbgt": 30.82,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-24T12:00",
+    "temperature": 40.3,
+    "humidity": 27,
+    "wind_speed": 5.05,
+    "solar_radiation": 974.0,
+    "wbgt": 31.57,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-24T13:00",
+    "temperature": 42.4,
+    "humidity": 21,
+    "wind_speed": 5.5,
+    "solar_radiation": 983.0,
+    "wbgt": 31.83,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-24T14:00",
+    "temperature": 43.9,
+    "humidity": 17,
+    "wind_speed": 6.01,
+    "solar_radiation": 923.0,
+    "wbgt": 31.74,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-24T15:00",
+    "temperature": 44.6,
+    "humidity": 14,
+    "wind_speed": 5.76,
+    "solar_radiation": 799.0,
+    "wbgt": 31.09,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-24T16:00",
+    "temperature": 44.6,
+    "humidity": 13,
+    "wind_speed": 6.15,
+    "solar_radiation": 623.0,
+    "wbgt": 30.42,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-24T17:00",
+    "temperature": 43.8,
+    "humidity": 14,
+    "wind_speed": 6.21,
+    "solar_radiation": 411.0,
+    "wbgt": 29.78,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-24T18:00",
+    "temperature": 42.3,
+    "humidity": 17,
+    "wind_speed": 5.32,
+    "solar_radiation": 192.0,
+    "wbgt": 29.2,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-24T19:00",
+    "temperature": 39.9,
+    "humidity": 21,
+    "wind_speed": 4.78,
+    "solar_radiation": 29.0,
+    "wbgt": 28.13,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-24T20:00",
+    "temperature": 37.6,
+    "humidity": 27,
+    "wind_speed": 4.57,
+    "solar_radiation": 0.0,
+    "wbgt": 27.59,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-24T21:00",
+    "temperature": 35.5,
+    "humidity": 33,
+    "wind_speed": 4.44,
+    "solar_radiation": 0.0,
+    "wbgt": 26.97,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-24T22:00",
+    "temperature": 33.9,
+    "humidity": 39,
+    "wind_speed": 4.21,
+    "solar_radiation": 0.0,
+    "wbgt": 26.58,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-24T23:00",
+    "temperature": 32.5,
+    "humidity": 42,
+    "wind_speed": 3.85,
+    "solar_radiation": 0.0,
+    "wbgt": 25.81,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-25T00:00",
+    "temperature": 31.5,
+    "humidity": 47,
+    "wind_speed": 3.27,
+    "solar_radiation": 0.0,
+    "wbgt": 25.62,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-25T01:00",
+    "temperature": 30.6,
+    "humidity": 50,
+    "wind_speed": 2.69,
+    "solar_radiation": 0.0,
+    "wbgt": 25.21,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-25T02:00",
+    "temperature": 29.7,
+    "humidity": 54,
+    "wind_speed": 2.51,
+    "solar_radiation": 0.0,
+    "wbgt": 24.89,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-25T03:00",
+    "temperature": 29.0,
+    "humidity": 58,
+    "wind_speed": 2.38,
+    "solar_radiation": 0.0,
+    "wbgt": 24.71,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-25T04:00",
+    "temperature": 28.4,
+    "humidity": 60,
+    "wind_speed": 2.82,
+    "solar_radiation": 0.0,
+    "wbgt": 24.37,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-25T05:00",
+    "temperature": 28.0,
+    "humidity": 62,
+    "wind_speed": 3.22,
+    "solar_radiation": 0.0,
+    "wbgt": 24.21,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-25T06:00",
+    "temperature": 27.9,
+    "humidity": 64,
+    "wind_speed": 3.62,
+    "solar_radiation": 12.0,
+    "wbgt": 24.34,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-25T07:00",
+    "temperature": 28.9,
+    "humidity": 64,
+    "wind_speed": 4.65,
+    "solar_radiation": 142.0,
+    "wbgt": 25.5,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-25T08:00",
+    "temperature": 30.7,
+    "humidity": 58,
+    "wind_speed": 5.05,
+    "solar_radiation": 349.0,
+    "wbgt": 26.87,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-25T09:00",
+    "temperature": 33.1,
+    "humidity": 48,
+    "wind_speed": 5.24,
+    "solar_radiation": 570.0,
+    "wbgt": 28.19,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-25T10:00",
+    "temperature": 35.6,
+    "humidity": 39,
+    "wind_speed": 5.42,
+    "solar_radiation": 755.0,
+    "wbgt": 29.42,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-25T11:00",
+    "temperature": 38.0,
+    "humidity": 33,
+    "wind_speed": 5.73,
+    "solar_radiation": 894.0,
+    "wbgt": 30.69,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-25T12:00",
+    "temperature": 40.1,
+    "humidity": 26,
+    "wind_speed": 6.08,
+    "solar_radiation": 970.0,
+    "wbgt": 31.16,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-25T13:00",
+    "temperature": 41.9,
+    "humidity": 22,
+    "wind_speed": 6.48,
+    "solar_radiation": 976.0,
+    "wbgt": 31.66,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-25T14:00",
+    "temperature": 43.1,
+    "humidity": 19,
+    "wind_speed": 6.94,
+    "solar_radiation": 915.0,
+    "wbgt": 31.68,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-25T15:00",
+    "temperature": 43.7,
+    "humidity": 17,
+    "wind_speed": 7.24,
+    "solar_radiation": 791.0,
+    "wbgt": 31.32,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-25T16:00",
+    "temperature": 43.6,
+    "humidity": 16,
+    "wind_speed": 7.61,
+    "solar_radiation": 615.0,
+    "wbgt": 30.61,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-25T17:00",
+    "temperature": 42.7,
+    "humidity": 16,
+    "wind_speed": 7.63,
+    "solar_radiation": 405.0,
+    "wbgt": 29.55,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-25T18:00",
+    "temperature": 40.9,
+    "humidity": 19,
+    "wind_speed": 6.61,
+    "solar_radiation": 189.0,
+    "wbgt": 28.65,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-25T19:00",
+    "temperature": 38.7,
+    "humidity": 23,
+    "wind_speed": 5.85,
+    "solar_radiation": 29.0,
+    "wbgt": 27.64,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-25T20:00",
+    "temperature": 36.7,
+    "humidity": 27,
+    "wind_speed": 6.11,
+    "solar_radiation": 0.0,
+    "wbgt": 26.82,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-25T21:00",
+    "temperature": 34.9,
+    "humidity": 34,
+    "wind_speed": 6.0,
+    "solar_radiation": 0.0,
+    "wbgt": 26.6,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-25T22:00",
+    "temperature": 33.3,
+    "humidity": 41,
+    "wind_speed": 5.51,
+    "solar_radiation": 0.0,
+    "wbgt": 26.33,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-25T23:00",
+    "temperature": 31.9,
+    "humidity": 49,
+    "wind_speed": 5.06,
+    "solar_radiation": 0.0,
+    "wbgt": 26.2,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-26T00:00",
+    "temperature": 31.0,
+    "humidity": 54,
+    "wind_speed": 4.81,
+    "solar_radiation": 0.0,
+    "wbgt": 26.02,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-26T01:00",
+    "temperature": 30.3,
+    "humidity": 59,
+    "wind_speed": 4.66,
+    "solar_radiation": 0.0,
+    "wbgt": 25.98,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-26T02:00",
+    "temperature": 29.7,
+    "humidity": 62,
+    "wind_speed": 4.48,
+    "solar_radiation": 0.0,
+    "wbgt": 25.77,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-26T03:00",
+    "temperature": 29.2,
+    "humidity": 65,
+    "wind_speed": 3.98,
+    "solar_radiation": 0.0,
+    "wbgt": 25.65,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-26T04:00",
+    "temperature": 28.8,
+    "humidity": 68,
+    "wind_speed": 4.0,
+    "solar_radiation": 0.0,
+    "wbgt": 25.59,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-26T05:00",
+    "temperature": 28.5,
+    "humidity": 71,
+    "wind_speed": 4.05,
+    "solar_radiation": 0.0,
+    "wbgt": 25.63,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-26T06:00",
+    "temperature": 28.5,
+    "humidity": 72,
+    "wind_speed": 4.12,
+    "solar_radiation": 11.0,
+    "wbgt": 25.75,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-26T07:00",
+    "temperature": 29.5,
+    "humidity": 69,
+    "wind_speed": 6.07,
+    "solar_radiation": 133.0,
+    "wbgt": 26.57,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-26T08:00",
+    "temperature": 31.1,
+    "humidity": 61,
+    "wind_speed": 6.33,
+    "solar_radiation": 311.0,
+    "wbgt": 27.49,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-26T09:00",
+    "temperature": 32.7,
+    "humidity": 54,
+    "wind_speed": 6.07,
+    "solar_radiation": 478.0,
+    "wbgt": 28.43,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-26T10:00",
+    "temperature": 34.8,
+    "humidity": 46,
+    "wind_speed": 6.02,
+    "solar_radiation": 684.0,
+    "wbgt": 29.62,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-26T11:00",
+    "temperature": 37.1,
+    "humidity": 39,
+    "wind_speed": 6.23,
+    "solar_radiation": 866.0,
+    "wbgt": 30.9,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-26T12:00",
+    "temperature": 39.1,
+    "humidity": 33,
+    "wind_speed": 6.48,
+    "solar_radiation": 960.0,
+    "wbgt": 31.72,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-26T13:00",
+    "temperature": 40.9,
+    "humidity": 28,
+    "wind_speed": 6.72,
+    "solar_radiation": 966.0,
+    "wbgt": 32.22,
+    "risk": "Extreme"
+  },
+  {
+    "time": "2010-05-26T14:00",
+    "temperature": 42.2,
+    "humidity": 24,
+    "wind_speed": 7.08,
+    "solar_radiation": 906.0,
+    "wbgt": 32.25,
+    "risk": "Extreme"
+  },
+  {
+    "time": "2010-05-26T15:00",
+    "temperature": 42.9,
+    "humidity": 21,
+    "wind_speed": 7.2,
+    "solar_radiation": 783.0,
+    "wbgt": 31.82,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-26T16:00",
+    "temperature": 42.9,
+    "humidity": 20,
+    "wind_speed": 7.54,
+    "solar_radiation": 610.0,
+    "wbgt": 31.22,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-26T17:00",
+    "temperature": 42.1,
+    "humidity": 20,
+    "wind_speed": 7.72,
+    "solar_radiation": 402.0,
+    "wbgt": 30.22,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-26T18:00",
+    "temperature": 40.3,
+    "humidity": 24,
+    "wind_speed": 7.0,
+    "solar_radiation": 188.0,
+    "wbgt": 29.41,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-26T19:00",
+    "temperature": 38.1,
+    "humidity": 30,
+    "wind_speed": 6.71,
+    "solar_radiation": 29.0,
+    "wbgt": 28.6,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-26T20:00",
+    "temperature": 36.1,
+    "humidity": 37,
+    "wind_speed": 6.8,
+    "solar_radiation": 0.0,
+    "wbgt": 28.1,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-26T21:00",
+    "temperature": 34.4,
+    "humidity": 44,
+    "wind_speed": 6.5,
+    "solar_radiation": 0.0,
+    "wbgt": 27.71,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-26T22:00",
+    "temperature": 33.1,
+    "humidity": 50,
+    "wind_speed": 6.13,
+    "solar_radiation": 0.0,
+    "wbgt": 27.39,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-26T23:00",
+    "temperature": 32.1,
+    "humidity": 54,
+    "wind_speed": 5.49,
+    "solar_radiation": 0.0,
+    "wbgt": 27.01,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-27T00:00",
+    "temperature": 31.1,
+    "humidity": 57,
+    "wind_speed": 5.03,
+    "solar_radiation": 0.0,
+    "wbgt": 26.47,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-27T01:00",
+    "temperature": 30.4,
+    "humidity": 60,
+    "wind_speed": 4.79,
+    "solar_radiation": 0.0,
+    "wbgt": 26.18,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-27T02:00",
+    "temperature": 29.8,
+    "humidity": 63,
+    "wind_speed": 4.55,
+    "solar_radiation": 0.0,
+    "wbgt": 25.97,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-27T03:00",
+    "temperature": 29.4,
+    "humidity": 66,
+    "wind_speed": 3.97,
+    "solar_radiation": 0.0,
+    "wbgt": 25.94,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-27T04:00",
+    "temperature": 29.1,
+    "humidity": 69,
+    "wind_speed": 4.1,
+    "solar_radiation": 0.0,
+    "wbgt": 25.98,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-27T05:00",
+    "temperature": 28.9,
+    "humidity": 71,
+    "wind_speed": 4.41,
+    "solar_radiation": 0.0,
+    "wbgt": 26.0,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-27T06:00",
+    "temperature": 28.9,
+    "humidity": 72,
+    "wind_speed": 4.3,
+    "solar_radiation": 11.0,
+    "wbgt": 26.13,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-27T07:00",
+    "temperature": 29.6,
+    "humidity": 69,
+    "wind_speed": 6.66,
+    "solar_radiation": 114.0,
+    "wbgt": 26.61,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-27T08:00",
+    "temperature": 31.1,
+    "humidity": 62,
+    "wind_speed": 7.03,
+    "solar_radiation": 268.0,
+    "wbgt": 27.51,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-27T09:00",
+    "temperature": 32.9,
+    "humidity": 53,
+    "wind_speed": 6.48,
+    "solar_radiation": 442.0,
+    "wbgt": 28.41,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-27T10:00",
+    "temperature": 34.7,
+    "humidity": 47,
+    "wind_speed": 6.26,
+    "solar_radiation": 632.0,
+    "wbgt": 29.58,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-27T11:00",
+    "temperature": 37.0,
+    "humidity": 39,
+    "wind_speed": 6.31,
+    "solar_radiation": 862.0,
+    "wbgt": 30.81,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-27T12:00",
+    "temperature": 39.1,
+    "humidity": 32,
+    "wind_speed": 6.44,
+    "solar_radiation": 959.0,
+    "wbgt": 31.53,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-27T13:00",
+    "temperature": 40.8,
+    "humidity": 27,
+    "wind_speed": 6.63,
+    "solar_radiation": 965.0,
+    "wbgt": 31.92,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-27T14:00",
+    "temperature": 42.2,
+    "humidity": 23,
+    "wind_speed": 6.83,
+    "solar_radiation": 907.0,
+    "wbgt": 32.01,
+    "risk": "Extreme"
+  },
+  {
+    "time": "2010-05-27T15:00",
+    "temperature": 42.9,
+    "humidity": 20,
+    "wind_speed": 6.48,
+    "solar_radiation": 786.0,
+    "wbgt": 31.57,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-27T16:00",
+    "temperature": 43.0,
+    "humidity": 19,
+    "wind_speed": 6.87,
+    "solar_radiation": 613.0,
+    "wbgt": 31.05,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-27T17:00",
+    "temperature": 42.2,
+    "humidity": 19,
+    "wind_speed": 6.95,
+    "solar_radiation": 405.0,
+    "wbgt": 30.05,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-27T18:00",
+    "temperature": 40.7,
+    "humidity": 22,
+    "wind_speed": 6.12,
+    "solar_radiation": 190.0,
+    "wbgt": 29.27,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-27T19:00",
+    "temperature": 38.4,
+    "humidity": 27,
+    "wind_speed": 5.61,
+    "solar_radiation": 30.0,
+    "wbgt": 28.27,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-27T20:00",
+    "temperature": 36.4,
+    "humidity": 32,
+    "wind_speed": 5.7,
+    "solar_radiation": 0.0,
+    "wbgt": 27.52,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-27T21:00",
+    "temperature": 34.6,
+    "humidity": 39,
+    "wind_speed": 5.91,
+    "solar_radiation": 0.0,
+    "wbgt": 27.15,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-27T22:00",
+    "temperature": 32.9,
+    "humidity": 48,
+    "wind_speed": 5.8,
+    "solar_radiation": 0.0,
+    "wbgt": 26.95,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-27T23:00",
+    "temperature": 31.5,
+    "humidity": 58,
+    "wind_speed": 5.32,
+    "solar_radiation": 0.0,
+    "wbgt": 26.96,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-28T00:00",
+    "temperature": 30.7,
+    "humidity": 62,
+    "wind_speed": 5.07,
+    "solar_radiation": 0.0,
+    "wbgt": 26.69,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-28T01:00",
+    "temperature": 30.1,
+    "humidity": 65,
+    "wind_speed": 5.01,
+    "solar_radiation": 0.0,
+    "wbgt": 26.47,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-28T02:00",
+    "temperature": 29.6,
+    "humidity": 68,
+    "wind_speed": 5.13,
+    "solar_radiation": 0.0,
+    "wbgt": 26.33,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-28T03:00",
+    "temperature": 29.1,
+    "humidity": 70,
+    "wind_speed": 4.72,
+    "solar_radiation": 0.0,
+    "wbgt": 26.08,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-28T04:00",
+    "temperature": 28.8,
+    "humidity": 72,
+    "wind_speed": 4.69,
+    "solar_radiation": 0.0,
+    "wbgt": 26.01,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-28T05:00",
+    "temperature": 28.5,
+    "humidity": 73,
+    "wind_speed": 4.49,
+    "solar_radiation": 0.0,
+    "wbgt": 25.83,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-28T06:00",
+    "temperature": 28.7,
+    "humidity": 73,
+    "wind_speed": 4.27,
+    "solar_radiation": 11.0,
+    "wbgt": 26.05,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-28T07:00",
+    "temperature": 29.6,
+    "humidity": 68,
+    "wind_speed": 5.95,
+    "solar_radiation": 126.0,
+    "wbgt": 26.54,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-28T08:00",
+    "temperature": 30.9,
+    "humidity": 62,
+    "wind_speed": 5.81,
+    "solar_radiation": 257.0,
+    "wbgt": 27.33,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-28T09:00",
+    "temperature": 32.8,
+    "humidity": 54,
+    "wind_speed": 5.46,
+    "solar_radiation": 494.0,
+    "wbgt": 28.56,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-28T10:00",
+    "temperature": 35.0,
+    "humidity": 45,
+    "wind_speed": 5.42,
+    "solar_radiation": 692.0,
+    "wbgt": 29.68,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-28T11:00",
+    "temperature": 37.4,
+    "humidity": 37,
+    "wind_speed": 5.51,
+    "solar_radiation": 872.0,
+    "wbgt": 30.85,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-28T12:00",
+    "temperature": 39.1,
+    "humidity": 31,
+    "wind_speed": 5.77,
+    "solar_radiation": 958.0,
+    "wbgt": 31.35,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-28T13:00",
+    "temperature": 40.9,
+    "humidity": 27,
+    "wind_speed": 6.11,
+    "solar_radiation": 968.0,
+    "wbgt": 32.02,
+    "risk": "Extreme"
+  },
+  {
+    "time": "2010-05-28T14:00",
+    "temperature": 42.3,
+    "humidity": 23,
+    "wind_speed": 6.5,
+    "solar_radiation": 908.0,
+    "wbgt": 32.1,
+    "risk": "Extreme"
+  },
+  {
+    "time": "2010-05-28T15:00",
+    "temperature": 43.1,
+    "humidity": 20,
+    "wind_speed": 6.46,
+    "solar_radiation": 786.0,
+    "wbgt": 31.73,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-28T16:00",
+    "temperature": 43.2,
+    "humidity": 18,
+    "wind_speed": 6.73,
+    "solar_radiation": 612.0,
+    "wbgt": 30.92,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-28T17:00",
+    "temperature": 42.5,
+    "humidity": 18,
+    "wind_speed": 6.64,
+    "solar_radiation": 405.0,
+    "wbgt": 30.01,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-28T18:00",
+    "temperature": 40.7,
+    "humidity": 22,
+    "wind_speed": 5.87,
+    "solar_radiation": 191.0,
+    "wbgt": 29.28,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-28T19:00",
+    "temperature": 38.3,
+    "humidity": 29,
+    "wind_speed": 4.78,
+    "solar_radiation": 30.0,
+    "wbgt": 28.61,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-28T20:00",
+    "temperature": 36.2,
+    "humidity": 36,
+    "wind_speed": 4.46,
+    "solar_radiation": 0.0,
+    "wbgt": 28.07,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-28T21:00",
+    "temperature": 34.4,
+    "humidity": 43,
+    "wind_speed": 4.4,
+    "solar_radiation": 0.0,
+    "wbgt": 27.61,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-28T22:00",
+    "temperature": 33.0,
+    "humidity": 49,
+    "wind_speed": 4.36,
+    "solar_radiation": 0.0,
+    "wbgt": 27.21,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-28T23:00",
+    "temperature": 31.8,
+    "humidity": 55,
+    "wind_speed": 4.42,
+    "solar_radiation": 0.0,
+    "wbgt": 26.89,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-29T00:00",
+    "temperature": 31.0,
+    "humidity": 58,
+    "wind_speed": 4.23,
+    "solar_radiation": 0.0,
+    "wbgt": 26.52,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-29T01:00",
+    "temperature": 30.1,
+    "humidity": 63,
+    "wind_speed": 3.98,
+    "solar_radiation": 0.0,
+    "wbgt": 26.27,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-29T02:00",
+    "temperature": 29.4,
+    "humidity": 67,
+    "wind_speed": 3.76,
+    "solar_radiation": 0.0,
+    "wbgt": 26.06,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-29T03:00",
+    "temperature": 28.9,
+    "humidity": 70,
+    "wind_speed": 3.18,
+    "solar_radiation": 0.0,
+    "wbgt": 25.92,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-29T04:00",
+    "temperature": 28.5,
+    "humidity": 72,
+    "wind_speed": 3.1,
+    "solar_radiation": 0.0,
+    "wbgt": 25.75,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-29T05:00",
+    "temperature": 28.1,
+    "humidity": 74,
+    "wind_speed": 3.22,
+    "solar_radiation": 0.0,
+    "wbgt": 25.58,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-29T06:00",
+    "temperature": 28.1,
+    "humidity": 74,
+    "wind_speed": 3.61,
+    "solar_radiation": 12.0,
+    "wbgt": 25.59,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-29T07:00",
+    "temperature": 29.0,
+    "humidity": 70,
+    "wind_speed": 4.75,
+    "solar_radiation": 124.0,
+    "wbgt": 26.21,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-29T08:00",
+    "temperature": 30.4,
+    "humidity": 64,
+    "wind_speed": 5.06,
+    "solar_radiation": 288.0,
+    "wbgt": 27.17,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-29T09:00",
+    "temperature": 32.2,
+    "humidity": 55,
+    "wind_speed": 4.92,
+    "solar_radiation": 495.0,
+    "wbgt": 28.15,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-29T10:00",
+    "temperature": 34.3,
+    "humidity": 48,
+    "wind_speed": 4.88,
+    "solar_radiation": 706.0,
+    "wbgt": 29.52,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-29T11:00",
+    "temperature": 36.6,
+    "humidity": 40,
+    "wind_speed": 4.88,
+    "solar_radiation": 877.0,
+    "wbgt": 30.68,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-29T12:00",
+    "temperature": 38.2,
+    "humidity": 35,
+    "wind_speed": 5.02,
+    "solar_radiation": 952.0,
+    "wbgt": 31.34,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-29T13:00",
+    "temperature": 39.9,
+    "humidity": 30,
+    "wind_speed": 5.31,
+    "solar_radiation": 961.0,
+    "wbgt": 31.83,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-29T14:00",
+    "temperature": 41.2,
+    "humidity": 26,
+    "wind_speed": 5.68,
+    "solar_radiation": 901.0,
+    "wbgt": 31.93,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-29T15:00",
+    "temperature": 42.1,
+    "humidity": 23,
+    "wind_speed": 6.08,
+    "solar_radiation": 781.0,
+    "wbgt": 31.71,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-29T16:00",
+    "temperature": 42.2,
+    "humidity": 21,
+    "wind_speed": 6.34,
+    "solar_radiation": 579.0,
+    "wbgt": 30.91,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-29T17:00",
+    "temperature": 41.4,
+    "humidity": 22,
+    "wind_speed": 6.34,
+    "solar_radiation": 366.0,
+    "wbgt": 30.14,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-29T18:00",
+    "temperature": 39.8,
+    "humidity": 26,
+    "wind_speed": 5.49,
+    "solar_radiation": 185.0,
+    "wbgt": 29.48,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-29T19:00",
+    "temperature": 37.5,
+    "humidity": 33,
+    "wind_speed": 4.24,
+    "solar_radiation": 30.0,
+    "wbgt": 28.71,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-29T20:00",
+    "temperature": 35.4,
+    "humidity": 41,
+    "wind_speed": 3.89,
+    "solar_radiation": 0.0,
+    "wbgt": 28.2,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-29T21:00",
+    "temperature": 33.7,
+    "humidity": 48,
+    "wind_speed": 3.89,
+    "solar_radiation": 0.0,
+    "wbgt": 27.71,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-29T22:00",
+    "temperature": 32.5,
+    "humidity": 54,
+    "wind_speed": 3.98,
+    "solar_radiation": 0.0,
+    "wbgt": 27.41,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-29T23:00",
+    "temperature": 31.4,
+    "humidity": 57,
+    "wind_speed": 4.1,
+    "solar_radiation": 0.0,
+    "wbgt": 26.77,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-30T00:00",
+    "temperature": 30.6,
+    "humidity": 60,
+    "wind_speed": 4.41,
+    "solar_radiation": 0.0,
+    "wbgt": 26.38,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-30T01:00",
+    "temperature": 29.6,
+    "humidity": 64,
+    "wind_speed": 4.44,
+    "solar_radiation": 0.0,
+    "wbgt": 25.9,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-30T02:00",
+    "temperature": 28.8,
+    "humidity": 69,
+    "wind_speed": 4.2,
+    "solar_radiation": 0.0,
+    "wbgt": 25.7,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-30T03:00",
+    "temperature": 28.2,
+    "humidity": 73,
+    "wind_speed": 3.81,
+    "solar_radiation": 0.0,
+    "wbgt": 25.56,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-30T04:00",
+    "temperature": 27.8,
+    "humidity": 75,
+    "wind_speed": 3.73,
+    "solar_radiation": 0.0,
+    "wbgt": 25.38,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-30T05:00",
+    "temperature": 27.5,
+    "humidity": 76,
+    "wind_speed": 3.58,
+    "solar_radiation": 0.0,
+    "wbgt": 25.2,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-30T06:00",
+    "temperature": 27.5,
+    "humidity": 76,
+    "wind_speed": 3.36,
+    "solar_radiation": 12.0,
+    "wbgt": 25.22,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-30T07:00",
+    "temperature": 28.5,
+    "humidity": 71,
+    "wind_speed": 4.61,
+    "solar_radiation": 133.0,
+    "wbgt": 25.86,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-30T08:00",
+    "temperature": 30.0,
+    "humidity": 63,
+    "wind_speed": 4.74,
+    "solar_radiation": 291.0,
+    "wbgt": 26.69,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-30T09:00",
+    "temperature": 31.8,
+    "humidity": 55,
+    "wind_speed": 4.33,
+    "solar_radiation": 508.0,
+    "wbgt": 27.82,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-30T10:00",
+    "temperature": 33.8,
+    "humidity": 47,
+    "wind_speed": 3.79,
+    "solar_radiation": 717.0,
+    "wbgt": 28.98,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-30T11:00",
+    "temperature": 35.8,
+    "humidity": 40,
+    "wind_speed": 3.61,
+    "solar_radiation": 872.0,
+    "wbgt": 30.0,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-30T12:00",
+    "temperature": 37.5,
+    "humidity": 35,
+    "wind_speed": 3.35,
+    "solar_radiation": 953.0,
+    "wbgt": 30.79,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-30T13:00",
+    "temperature": 39.0,
+    "humidity": 30,
+    "wind_speed": 3.42,
+    "solar_radiation": 966.0,
+    "wbgt": 31.14,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-30T14:00",
+    "temperature": 40.2,
+    "humidity": 26,
+    "wind_speed": 3.37,
+    "solar_radiation": 908.0,
+    "wbgt": 31.18,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-30T15:00",
+    "temperature": 41.0,
+    "humidity": 23,
+    "wind_speed": 3.1,
+    "solar_radiation": 786.0,
+    "wbgt": 30.92,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-30T16:00",
+    "temperature": 41.3,
+    "humidity": 21,
+    "wind_speed": 3.11,
+    "solar_radiation": 598.0,
+    "wbgt": 30.31,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-30T17:00",
+    "temperature": 41.2,
+    "humidity": 20,
+    "wind_speed": 3.01,
+    "solar_radiation": 399.0,
+    "wbgt": 29.61,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-30T18:00",
+    "temperature": 40.5,
+    "humidity": 20,
+    "wind_speed": 2.7,
+    "solar_radiation": 186.0,
+    "wbgt": 28.68,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-30T19:00",
+    "temperature": 38.3,
+    "humidity": 24,
+    "wind_speed": 1.97,
+    "solar_radiation": 31.0,
+    "wbgt": 27.63,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-30T20:00",
+    "temperature": 35.8,
+    "humidity": 35,
+    "wind_speed": 2.8,
+    "solar_radiation": 0.0,
+    "wbgt": 27.6,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-30T21:00",
+    "temperature": 33.5,
+    "humidity": 48,
+    "wind_speed": 3.81,
+    "solar_radiation": 0.0,
+    "wbgt": 27.53,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-30T22:00",
+    "temperature": 32.2,
+    "humidity": 57,
+    "wind_speed": 3.85,
+    "solar_radiation": 0.0,
+    "wbgt": 27.51,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-30T23:00",
+    "temperature": 31.3,
+    "humidity": 62,
+    "wind_speed": 3.52,
+    "solar_radiation": 0.0,
+    "wbgt": 27.28,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-31T00:00",
+    "temperature": 30.9,
+    "humidity": 63,
+    "wind_speed": 3.52,
+    "solar_radiation": 0.0,
+    "wbgt": 27.03,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-31T01:00",
+    "temperature": 30.5,
+    "humidity": 59,
+    "wind_speed": 4.2,
+    "solar_radiation": 0.0,
+    "wbgt": 26.17,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-31T02:00",
+    "temperature": 29.6,
+    "humidity": 58,
+    "wind_speed": 4.7,
+    "solar_radiation": 0.0,
+    "wbgt": 25.21,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-31T03:00",
+    "temperature": 28.5,
+    "humidity": 64,
+    "wind_speed": 4.71,
+    "solar_radiation": 0.0,
+    "wbgt": 24.86,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-31T04:00",
+    "temperature": 27.6,
+    "humidity": 73,
+    "wind_speed": 4.11,
+    "solar_radiation": 0.0,
+    "wbgt": 24.97,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-31T05:00",
+    "temperature": 26.9,
+    "humidity": 79,
+    "wind_speed": 3.2,
+    "solar_radiation": 0.0,
+    "wbgt": 24.93,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-31T06:00",
+    "temperature": 26.7,
+    "humidity": 81,
+    "wind_speed": 2.79,
+    "solar_radiation": 13.0,
+    "wbgt": 24.97,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-31T07:00",
+    "temperature": 27.7,
+    "humidity": 77,
+    "wind_speed": 4.34,
+    "solar_radiation": 135.0,
+    "wbgt": 25.72,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-31T08:00",
+    "temperature": 29.2,
+    "humidity": 68,
+    "wind_speed": 3.88,
+    "solar_radiation": 327.0,
+    "wbgt": 26.58,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-31T09:00",
+    "temperature": 31.2,
+    "humidity": 56,
+    "wind_speed": 3.48,
+    "solar_radiation": 535.0,
+    "wbgt": 27.46,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-31T10:00",
+    "temperature": 33.5,
+    "humidity": 45,
+    "wind_speed": 3.49,
+    "solar_radiation": 737.0,
+    "wbgt": 28.48,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-31T11:00",
+    "temperature": 35.9,
+    "humidity": 36,
+    "wind_speed": 3.5,
+    "solar_radiation": 889.0,
+    "wbgt": 29.47,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-31T12:00",
+    "temperature": 37.9,
+    "humidity": 29,
+    "wind_speed": 3.58,
+    "solar_radiation": 967.0,
+    "wbgt": 30.03,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-31T13:00",
+    "temperature": 39.7,
+    "humidity": 24,
+    "wind_speed": 3.8,
+    "solar_radiation": 978.0,
+    "wbgt": 30.45,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-31T14:00",
+    "temperature": 40.9,
+    "humidity": 20,
+    "wind_speed": 3.98,
+    "solar_radiation": 920.0,
+    "wbgt": 30.32,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-31T15:00",
+    "temperature": 41.5,
+    "humidity": 18,
+    "wind_speed": 4.14,
+    "solar_radiation": 796.0,
+    "wbgt": 30.01,
+    "risk": "High"
+  },
+  {
+    "time": "2010-05-31T16:00",
+    "temperature": 41.6,
+    "humidity": 17,
+    "wind_speed": 4.09,
+    "solar_radiation": 620.0,
+    "wbgt": 29.49,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-31T17:00",
+    "temperature": 41.1,
+    "humidity": 17,
+    "wind_speed": 3.89,
+    "solar_radiation": 409.0,
+    "wbgt": 28.72,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-31T18:00",
+    "temperature": 39.9,
+    "humidity": 20,
+    "wind_speed": 3.26,
+    "solar_radiation": 194.0,
+    "wbgt": 28.22,
+    "risk": "Moderate"
+  },
+  {
+    "time": "2010-05-31T19:00",
+    "temperature": 37.0,
+    "humidity": 30,
+    "wind_speed": 3.32,
+    "solar_radiation": 32.0,
+    "wbgt": 27.77,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-31T20:00",
+    "temperature": 33.8,
+    "humidity": 46,
+    "wind_speed": 5.02,
+    "solar_radiation": 0.0,
+    "wbgt": 27.5,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-31T21:00",
+    "temperature": 31.7,
+    "humidity": 59,
+    "wind_speed": 5.32,
+    "solar_radiation": 0.0,
+    "wbgt": 27.26,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-31T22:00",
+    "temperature": 31.0,
+    "humidity": 64,
+    "wind_speed": 5.04,
+    "solar_radiation": 0.0,
+    "wbgt": 27.2,
+    "risk": "Low"
+  },
+  {
+    "time": "2010-05-31T23:00",
+    "temperature": 31.1,
+    "humidity": 61,
+    "wind_speed": 4.24,
+    "solar_radiation": 0.0,
+    "wbgt": 26.96,
+    "risk": "Low"
+  }
+]

@@ -1,0 +1,348 @@
+{
+  "generated_at": "2026-09-10T13:00",
+  "city_wide_peak_wbgt": 29.95,
+  "source_weather": {
+    "temperature": 34.5,
+    "humidity": 47,
+    "wind_speed": 2.11,
+    "solar_radiation": 881.0
+  },
+  "wards": {
+    "1": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.015,
+      "adjusted_wbgt": 30.4,
+      "risk_category": "High",
+      "ward_name": "Ward 01"
+    },
+    "2": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.026,
+      "adjusted_wbgt": 30.73,
+      "risk_category": "High",
+      "ward_name": "Ward 02"
+    },
+    "3": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.039,
+      "adjusted_wbgt": 31.12,
+      "risk_category": "High",
+      "ward_name": "Ward 03"
+    },
+    "4": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.113,
+      "adjusted_wbgt": 33.33,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 04"
+    },
+    "5": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.098,
+      "adjusted_wbgt": 32.89,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 05"
+    },
+    "6": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.058,
+      "adjusted_wbgt": 31.69,
+      "risk_category": "High",
+      "ward_name": "Ward 06"
+    },
+    "7": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.012,
+      "adjusted_wbgt": 30.31,
+      "risk_category": "High",
+      "ward_name": "Ward 07"
+    },
+    "8": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.117,
+      "adjusted_wbgt": 33.45,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 08"
+    },
+    "9": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.093,
+      "adjusted_wbgt": 32.74,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 09"
+    },
+    "10": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.058,
+      "adjusted_wbgt": 31.69,
+      "risk_category": "High",
+      "ward_name": "Ward 10"
+    },
+    "11": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.084,
+      "adjusted_wbgt": 32.47,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 11"
+    },
+    "12": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.006,
+      "adjusted_wbgt": 30.13,
+      "risk_category": "High",
+      "ward_name": "Ward 12"
+    },
+    "13": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.054,
+      "adjusted_wbgt": 31.57,
+      "risk_category": "High",
+      "ward_name": "Ward 13"
+    },
+    "14": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.257,
+      "adjusted_wbgt": 37.65,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 14"
+    },
+    "15": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.162,
+      "adjusted_wbgt": 34.8,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 15"
+    },
+    "16": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.178,
+      "adjusted_wbgt": 35.28,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 16"
+    },
+    "17": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.121,
+      "adjusted_wbgt": 33.57,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 17"
+    },
+    "18": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.163,
+      "adjusted_wbgt": 34.83,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 18"
+    },
+    "19": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.131,
+      "adjusted_wbgt": 33.87,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 19"
+    },
+    "20": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.188,
+      "adjusted_wbgt": 35.58,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 20"
+    },
+    "21": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.142,
+      "adjusted_wbgt": 34.2,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 21"
+    },
+    "22": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.129,
+      "adjusted_wbgt": 33.81,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 22"
+    },
+    "23": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.146,
+      "adjusted_wbgt": 34.32,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 23"
+    },
+    "24": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.116,
+      "adjusted_wbgt": 33.42,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 24"
+    },
+    "25": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.206,
+      "adjusted_wbgt": 36.12,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 25"
+    },
+    "26": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.057,
+      "adjusted_wbgt": 31.66,
+      "risk_category": "High",
+      "ward_name": "Ward 26"
+    },
+    "27": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.077,
+      "adjusted_wbgt": 32.26,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 27"
+    },
+    "28": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.114,
+      "adjusted_wbgt": 33.36,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 28"
+    },
+    "29": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.166,
+      "adjusted_wbgt": 34.92,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 29"
+    },
+    "30": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.238,
+      "adjusted_wbgt": 37.08,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 30"
+    },
+    "31": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.163,
+      "adjusted_wbgt": 34.83,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 31"
+    },
+    "32": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.188,
+      "adjusted_wbgt": 35.58,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 32"
+    },
+    "33": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.18,
+      "adjusted_wbgt": 35.34,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 33"
+    },
+    "34": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.074,
+      "adjusted_wbgt": 32.17,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 34"
+    },
+    "35": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.143,
+      "adjusted_wbgt": 34.23,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 35"
+    },
+    "36": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.033,
+      "adjusted_wbgt": 30.94,
+      "risk_category": "High",
+      "ward_name": "Ward 36"
+    },
+    "37": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.034,
+      "adjusted_wbgt": 30.97,
+      "risk_category": "High",
+      "ward_name": "Ward 37"
+    },
+    "38": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.207,
+      "adjusted_wbgt": 36.15,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 38"
+    },
+    "39": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.293,
+      "adjusted_wbgt": 38.73,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 39"
+    },
+    "40": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.179,
+      "adjusted_wbgt": 35.31,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 40"
+    },
+    "41": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.047,
+      "adjusted_wbgt": 31.36,
+      "risk_category": "High",
+      "ward_name": "Ward 41"
+    },
+    "42": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.112,
+      "adjusted_wbgt": 33.3,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 42"
+    },
+    "43": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.1,
+      "adjusted_wbgt": 32.94,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 43"
+    },
+    "44": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.098,
+      "adjusted_wbgt": 32.89,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 44"
+    },
+    "45": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.081,
+      "adjusted_wbgt": 32.38,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 45"
+    },
+    "46": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.075,
+      "adjusted_wbgt": 32.2,
+      "risk_category": "Extreme",
+      "ward_name": "Ward 46"
+    },
+    "47": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.023,
+      "adjusted_wbgt": 30.64,
+      "risk_category": "High",
+      "ward_name": "Ward 47"
+    },
+    "48": {
+      "raw_wbgt": 29.95,
+      "vulnerability_multiplier": 1.046,
+      "adjusted_wbgt": 31.33,
+      "risk_category": "High",
+      "ward_name": "Ward 48"
+    }
+  }
+}

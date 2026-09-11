@@ -1,0 +1,157 @@
+{
+  "2010-05-01": {
+    "peak_wbgt": 29.4,
+    "peak_temperature": 38.9,
+    "peak_risk": "Moderate"
+  },
+  "2010-05-02": {
+    "peak_wbgt": 30.98,
+    "peak_temperature": 40.3,
+    "peak_risk": "High"
+  },
+  "2010-05-03": {
+    "peak_wbgt": 31.26,
+    "peak_temperature": 40.4,
+    "peak_risk": "High"
+  },
+  "2010-05-04": {
+    "peak_wbgt": 30.74,
+    "peak_temperature": 40.8,
+    "peak_risk": "High"
+  },
+  "2010-05-05": {
+    "peak_wbgt": 30.37,
+    "peak_temperature": 39.3,
+    "peak_risk": "High"
+  },
+  "2010-05-06": {
+    "peak_wbgt": 30.99,
+    "peak_temperature": 40.5,
+    "peak_risk": "High"
+  },
+  "2010-05-07": {
+    "peak_wbgt": 30.02,
+    "peak_temperature": 41.2,
+    "peak_risk": "High"
+  },
+  "2010-05-08": {
+    "peak_wbgt": 29.97,
+    "peak_temperature": 41.5,
+    "peak_risk": "Moderate"
+  },
+  "2010-05-09": {
+    "peak_wbgt": 29.78,
+    "peak_temperature": 41.6,
+    "peak_risk": "Moderate"
+  },
+  "2010-05-10": {
+    "peak_wbgt": 28.65,
+    "peak_temperature": 40.7,
+    "peak_risk": "Moderate"
+  },
+  "2010-05-11": {
+    "peak_wbgt": 30.11,
+    "peak_temperature": 40.4,
+    "peak_risk": "High"
+  },
+  "2010-05-12": {
+    "peak_wbgt": 30.63,
+    "peak_temperature": 42.2,
+    "peak_risk": "High"
+  },
+  "2010-05-13": {
+    "peak_wbgt": 30.62,
+    "peak_temperature": 41.8,
+    "peak_risk": "High"
+  },
+  "2010-05-14": {
+    "peak_wbgt": 31.22,
+    "peak_temperature": 42.4,
+    "peak_risk": "High"
+  },
+  "2010-05-15": {
+    "peak_wbgt": 30.77,
+    "peak_temperature": 40.8,
+    "peak_risk": "High"
+  },
+  "2010-05-16": {
+    "peak_wbgt": 31.08,
+    "peak_temperature": 41.2,
+    "peak_risk": "High"
+  },
+  "2010-05-17": {
+    "peak_wbgt": 30.58,
+    "peak_temperature": 40.7,
+    "peak_risk": "High"
+  },
+  "2010-05-18": {
+    "peak_wbgt": 29.9,
+    "peak_temperature": 42.4,
+    "peak_risk": "Moderate"
+  },
+  "2010-05-19": {
+    "peak_wbgt": 31.41,
+    "peak_temperature": 43.4,
+    "peak_risk": "High"
+  },
+  "2010-05-20": {
+    "peak_wbgt": 32.85,
+    "peak_temperature": 43.7,
+    "peak_risk": "Extreme"
+  },
+  "2010-05-21": {
+    "peak_wbgt": 32.38,
+    "peak_temperature": 45.1,
+    "peak_risk": "Extreme"
+  },
+  "2010-05-22": {
+    "peak_wbgt": 32.51,
+    "peak_temperature": 42.9,
+    "peak_risk": "Extreme"
+  },
+  "2010-05-23": {
+    "peak_wbgt": 32.06,
+    "peak_temperature": 43.5,
+    "peak_risk": "Extreme"
+  },
+  "2010-05-24": {
+    "peak_wbgt": 31.83,
+    "peak_temperature": 42.4,
+    "peak_risk": "High"
+  },
+  "2010-05-25": {
+    "peak_wbgt": 31.68,
+    "peak_temperature": 43.1,
+    "peak_risk": "High"
+  },
+  "2010-05-26": {
+    "peak_wbgt": 32.25,
+    "peak_temperature": 42.2,
+    "peak_risk": "Extreme"
+  },
+  "2010-05-27": {
+    "peak_wbgt": 32.01,
+    "peak_temperature": 42.2,
+    "peak_risk": "Extreme"
+  },
+  "2010-05-28": {
+    "peak_wbgt": 32.1,
+    "peak_temperature": 42.3,
+    "peak_risk": "Extreme"
+  },
+  "2010-05-29": {
+    "peak_wbgt": 31.93,
+    "peak_temperature": 41.2,
+    "peak_risk": "High"
+  },
+  "2010-05-30": {
+    "peak_wbgt": 31.18,
+    "peak_temperature": 40.2,
+    "peak_risk": "High"
+  },
+  "2010-05-31": {
+    "peak_wbgt": 30.45,
+    "peak_temperature": 39.7,
+    "peak_risk": "High"
+  }
+}

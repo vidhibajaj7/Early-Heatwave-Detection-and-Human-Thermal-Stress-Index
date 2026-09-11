@@ -1,0 +1,12 @@
+Fetching live weather data...
+Peak WBGT in next 24h: 29.95 at 2026-09-10T13:00 (city-wide baseline risk: Moderate)
+Loading ward vulnerability data...
+Calculating per-ward risk...
+Saved per-ward risk data for 48 wards to ward_risk_output.json
+
+Top 5 most at-risk wards right now:
+  Ward 14: Extreme (adjusted WBGT 38.94)
+  Ward 30: Extreme (adjusted WBGT 38.94)
+  Ward 39: Extreme (adjusted WBGT 38.94)
+  Ward 38: Extreme (adjusted WBGT 38.12)
+  Ward 25: Extreme (adjusted WBGT 37.93)

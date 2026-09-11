@@ -1,0 +1,38 @@
+Fetching May 2010 historical weather for Ahmedabad...
+Data completeness: 744 out of 744 hours available (0 skipped due to missing data)
+Saved 744 hourly records to wbgt_may2010.json
+
+Day-by-day peak WBGT for May 2010:
+  2010-05-01: peak WBGT 29.4 (temp 38.9C, risk: Moderate)
+  2010-05-02: peak WBGT 30.98 (temp 40.3C, risk: High)
+  2010-05-03: peak WBGT 31.26 (temp 40.4C, risk: High)
+  2010-05-04: peak WBGT 30.74 (temp 40.8C, risk: High)
+  2010-05-05: peak WBGT 30.37 (temp 39.3C, risk: High)
+  2010-05-06: peak WBGT 30.99 (temp 40.5C, risk: High)
+  2010-05-07: peak WBGT 30.02 (temp 41.2C, risk: High)
+  2010-05-08: peak WBGT 29.97 (temp 41.5C, risk: Moderate)
+  2010-05-09: peak WBGT 29.78 (temp 41.6C, risk: Moderate)
+  2010-05-10: peak WBGT 28.65 (temp 40.7C, risk: Moderate)
+  2010-05-11: peak WBGT 30.11 (temp 40.4C, risk: High)
+  2010-05-12: peak WBGT 30.63 (temp 42.2C, risk: High)
+  2010-05-13: peak WBGT 30.62 (temp 41.8C, risk: High)
+  2010-05-14: peak WBGT 31.22 (temp 42.4C, risk: High)
+  2010-05-15: peak WBGT 30.77 (temp 40.8C, risk: High)
+  2010-05-16: peak WBGT 31.08 (temp 41.2C, risk: High)
+  2010-05-17: peak WBGT 30.58 (temp 40.7C, risk: High)
+  2010-05-18: peak WBGT 29.9 (temp 42.4C, risk: Moderate)
+  2010-05-19: peak WBGT 31.41 (temp 43.4C, risk: High)  <-- known peak heat wave period (Azhar et al. 2014)
+  2010-05-20: peak WBGT 32.85 (temp 43.7C, risk: Extreme)  <-- known peak heat wave period (Azhar et al. 2014)
+  2010-05-21: peak WBGT 32.38 (temp 45.1C, risk: Extreme)  <-- known single worst mortality day (May 21, 2010)
+  2010-05-22: peak WBGT 32.51 (temp 42.9C, risk: Extreme)  <-- known peak heat wave period (Azhar et al. 2014)
+  2010-05-23: peak WBGT 32.06 (temp 43.5C, risk: Extreme)  <-- known peak heat wave period (Azhar et al. 2014)
+  2010-05-24: peak WBGT 31.83 (temp 42.4C, risk: High)  <-- known peak heat wave period (Azhar et al. 2014)
+  2010-05-25: peak WBGT 31.68 (temp 43.1C, risk: High)  <-- known peak heat wave period (Azhar et al. 2014)
+  2010-05-26: peak WBGT 32.25 (temp 42.2C, risk: Extreme)
+  2010-05-27: peak WBGT 32.01 (temp 42.2C, risk: Extreme)
+  2010-05-28: peak WBGT 32.1 (temp 42.3C, risk: Extreme)
+  2010-05-29: peak WBGT 31.93 (temp 41.2C, risk: High)
+  2010-05-30: peak WBGT 31.18 (temp 40.2C, risk: High)
+  2010-05-31: peak WBGT 30.45 (temp 39.7C, risk: High)
+
+Calibration check: does our 'Extreme' (WBGT >= 32) category line up with the known May 19-25, 2010 heat wave period? Compare the marked rows above.

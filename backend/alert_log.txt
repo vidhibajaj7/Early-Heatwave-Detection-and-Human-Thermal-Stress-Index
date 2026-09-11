@@ -1,0 +1,243 @@
+
+Ward 39 -- Extreme risk (WBGT 38.73), alerting contacts:
+  [SIMULATED] To +91000000039: [HEAT ALERT] Ward 39 has reached Extreme risk (WBGT 38.73). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000139: [HEAT ALERT] Ward 39 is at Extreme risk today (WBGT 38.73). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000239: [HEAT ALERT] Ward 39 is at Extreme risk (WBGT 38.73). Please prepare for potential heat-related admissions today.
+
+Ward 14 -- Extreme risk (WBGT 37.65), alerting contacts:
+  [SIMULATED] To +91000000014: [HEAT ALERT] Ward 14 has reached Extreme risk (WBGT 37.65). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000114: [HEAT ALERT] Ward 14 is at Extreme risk today (WBGT 37.65). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000214: [HEAT ALERT] Ward 14 is at Extreme risk (WBGT 37.65). Please prepare for potential heat-related admissions today.
+
+Ward 30 -- Extreme risk (WBGT 37.08), alerting contacts:
+  [SIMULATED] To +91000000030: [HEAT ALERT] Ward 30 has reached Extreme risk (WBGT 37.08). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000130: [HEAT ALERT] Ward 30 is at Extreme risk today (WBGT 37.08). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000230: [HEAT ALERT] Ward 30 is at Extreme risk (WBGT 37.08). Please prepare for potential heat-related admissions today.
+
+Ward 38 -- Extreme risk (WBGT 36.15), alerting contacts:
+  [SIMULATED] To +91000000038: [HEAT ALERT] Ward 38 has reached Extreme risk (WBGT 36.15). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000138: [HEAT ALERT] Ward 38 is at Extreme risk today (WBGT 36.15). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000238: [HEAT ALERT] Ward 38 is at Extreme risk (WBGT 36.15). Please prepare for potential heat-related admissions today.
+
+Ward 25 -- Extreme risk (WBGT 36.12), alerting contacts:
+  [SIMULATED] To +91000000025: [HEAT ALERT] Ward 25 has reached Extreme risk (WBGT 36.12). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000125: [HEAT ALERT] Ward 25 is at Extreme risk today (WBGT 36.12). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000225: [HEAT ALERT] Ward 25 is at Extreme risk (WBGT 36.12). Please prepare for potential heat-related admissions today.
+
+Ward 20 -- Extreme risk (WBGT 35.58), alerting contacts:
+  [SIMULATED] To +91000000020: [HEAT ALERT] Ward 20 has reached Extreme risk (WBGT 35.58). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000120: [HEAT ALERT] Ward 20 is at Extreme risk today (WBGT 35.58). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000220: [HEAT ALERT] Ward 20 is at Extreme risk (WBGT 35.58). Please prepare for potential heat-related admissions today.
+
+Ward 32 -- Extreme risk (WBGT 35.58), alerting contacts:
+  [SIMULATED] To +91000000032: [HEAT ALERT] Ward 32 has reached Extreme risk (WBGT 35.58). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000132: [HEAT ALERT] Ward 32 is at Extreme risk today (WBGT 35.58). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000232: [HEAT ALERT] Ward 32 is at Extreme risk (WBGT 35.58). Please prepare for potential heat-related admissions today.
+
+Ward 33 -- Extreme risk (WBGT 35.34), alerting contacts:
+  [SIMULATED] To +91000000033: [HEAT ALERT] Ward 33 has reached Extreme risk (WBGT 35.34). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000133: [HEAT ALERT] Ward 33 is at Extreme risk today (WBGT 35.34). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000233: [HEAT ALERT] Ward 33 is at Extreme risk (WBGT 35.34). Please prepare for potential heat-related admissions today.
+
+Ward 40 -- Extreme risk (WBGT 35.31), alerting contacts:
+  [SIMULATED] To +91000000040: [HEAT ALERT] Ward 40 has reached Extreme risk (WBGT 35.31). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000140: [HEAT ALERT] Ward 40 is at Extreme risk today (WBGT 35.31). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000240: [HEAT ALERT] Ward 40 is at Extreme risk (WBGT 35.31). Please prepare for potential heat-related admissions today.
+
+Ward 16 -- Extreme risk (WBGT 35.28), alerting contacts:
+  [SIMULATED] To +91000000016: [HEAT ALERT] Ward 16 has reached Extreme risk (WBGT 35.28). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000116: [HEAT ALERT] Ward 16 is at Extreme risk today (WBGT 35.28). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000216: [HEAT ALERT] Ward 16 is at Extreme risk (WBGT 35.28). Please prepare for potential heat-related admissions today.
+
+Ward 29 -- Extreme risk (WBGT 34.92), alerting contacts:
+  [SIMULATED] To +91000000029: [HEAT ALERT] Ward 29 has reached Extreme risk (WBGT 34.92). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000129: [HEAT ALERT] Ward 29 is at Extreme risk today (WBGT 34.92). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000229: [HEAT ALERT] Ward 29 is at Extreme risk (WBGT 34.92). Please prepare for potential heat-related admissions today.
+
+Ward 18 -- Extreme risk (WBGT 34.83), alerting contacts:
+  [SIMULATED] To +91000000018: [HEAT ALERT] Ward 18 has reached Extreme risk (WBGT 34.83). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000118: [HEAT ALERT] Ward 18 is at Extreme risk today (WBGT 34.83). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000218: [HEAT ALERT] Ward 18 is at Extreme risk (WBGT 34.83). Please prepare for potential heat-related admissions today.
+
+Ward 31 -- Extreme risk (WBGT 34.83), alerting contacts:
+  [SIMULATED] To +91000000031: [HEAT ALERT] Ward 31 has reached Extreme risk (WBGT 34.83). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000131: [HEAT ALERT] Ward 31 is at Extreme risk today (WBGT 34.83). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000231: [HEAT ALERT] Ward 31 is at Extreme risk (WBGT 34.83). Please prepare for potential heat-related admissions today.
+
+Ward 15 -- Extreme risk (WBGT 34.8), alerting contacts:
+  [SIMULATED] To +91000000015: [HEAT ALERT] Ward 15 has reached Extreme risk (WBGT 34.8). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000115: [HEAT ALERT] Ward 15 is at Extreme risk today (WBGT 34.8). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000215: [HEAT ALERT] Ward 15 is at Extreme risk (WBGT 34.8). Please prepare for potential heat-related admissions today.
+
+Ward 23 -- Extreme risk (WBGT 34.32), alerting contacts:
+  [SIMULATED] To +91000000023: [HEAT ALERT] Ward 23 has reached Extreme risk (WBGT 34.32). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000123: [HEAT ALERT] Ward 23 is at Extreme risk today (WBGT 34.32). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000223: [HEAT ALERT] Ward 23 is at Extreme risk (WBGT 34.32). Please prepare for potential heat-related admissions today.
+
+Ward 35 -- Extreme risk (WBGT 34.23), alerting contacts:
+  [SIMULATED] To +91000000035: [HEAT ALERT] Ward 35 has reached Extreme risk (WBGT 34.23). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000135: [HEAT ALERT] Ward 35 is at Extreme risk today (WBGT 34.23). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000235: [HEAT ALERT] Ward 35 is at Extreme risk (WBGT 34.23). Please prepare for potential heat-related admissions today.
+
+Ward 21 -- Extreme risk (WBGT 34.2), alerting contacts:
+  [SIMULATED] To +91000000021: [HEAT ALERT] Ward 21 has reached Extreme risk (WBGT 34.2). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000121: [HEAT ALERT] Ward 21 is at Extreme risk today (WBGT 34.2). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000221: [HEAT ALERT] Ward 21 is at Extreme risk (WBGT 34.2). Please prepare for potential heat-related admissions today.
+
+Ward 19 -- Extreme risk (WBGT 33.87), alerting contacts:
+  [SIMULATED] To +91000000019: [HEAT ALERT] Ward 19 has reached Extreme risk (WBGT 33.87). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000119: [HEAT ALERT] Ward 19 is at Extreme risk today (WBGT 33.87). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000219: [HEAT ALERT] Ward 19 is at Extreme risk (WBGT 33.87). Please prepare for potential heat-related admissions today.
+
+Ward 22 -- Extreme risk (WBGT 33.81), alerting contacts:
+  [SIMULATED] To +91000000022: [HEAT ALERT] Ward 22 has reached Extreme risk (WBGT 33.81). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000122: [HEAT ALERT] Ward 22 is at Extreme risk today (WBGT 33.81). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000222: [HEAT ALERT] Ward 22 is at Extreme risk (WBGT 33.81). Please prepare for potential heat-related admissions today.
+
+Ward 17 -- Extreme risk (WBGT 33.57), alerting contacts:
+  [SIMULATED] To +91000000017: [HEAT ALERT] Ward 17 has reached Extreme risk (WBGT 33.57). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000117: [HEAT ALERT] Ward 17 is at Extreme risk today (WBGT 33.57). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000217: [HEAT ALERT] Ward 17 is at Extreme risk (WBGT 33.57). Please prepare for potential heat-related admissions today.
+
+Ward 08 -- Extreme risk (WBGT 33.45), alerting contacts:
+  [SIMULATED] To +91000000008: [HEAT ALERT] Ward 08 has reached Extreme risk (WBGT 33.45). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000108: [HEAT ALERT] Ward 08 is at Extreme risk today (WBGT 33.45). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000208: [HEAT ALERT] Ward 08 is at Extreme risk (WBGT 33.45). Please prepare for potential heat-related admissions today.
+
+Ward 24 -- Extreme risk (WBGT 33.42), alerting contacts:
+  [SIMULATED] To +91000000024: [HEAT ALERT] Ward 24 has reached Extreme risk (WBGT 33.42). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000124: [HEAT ALERT] Ward 24 is at Extreme risk today (WBGT 33.42). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000224: [HEAT ALERT] Ward 24 is at Extreme risk (WBGT 33.42). Please prepare for potential heat-related admissions today.
+
+Ward 28 -- Extreme risk (WBGT 33.36), alerting contacts:
+  [SIMULATED] To +91000000028: [HEAT ALERT] Ward 28 has reached Extreme risk (WBGT 33.36). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000128: [HEAT ALERT] Ward 28 is at Extreme risk today (WBGT 33.36). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000228: [HEAT ALERT] Ward 28 is at Extreme risk (WBGT 33.36). Please prepare for potential heat-related admissions today.
+
+Ward 04 -- Extreme risk (WBGT 33.33), alerting contacts:
+  [SIMULATED] To +91000000004: [HEAT ALERT] Ward 04 has reached Extreme risk (WBGT 33.33). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000104: [HEAT ALERT] Ward 04 is at Extreme risk today (WBGT 33.33). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000204: [HEAT ALERT] Ward 04 is at Extreme risk (WBGT 33.33). Please prepare for potential heat-related admissions today.
+
+Ward 42 -- Extreme risk (WBGT 33.3), alerting contacts:
+  [SIMULATED] To +91000000042: [HEAT ALERT] Ward 42 has reached Extreme risk (WBGT 33.3). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000142: [HEAT ALERT] Ward 42 is at Extreme risk today (WBGT 33.3). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000242: [HEAT ALERT] Ward 42 is at Extreme risk (WBGT 33.3). Please prepare for potential heat-related admissions today.
+
+Ward 43 -- Extreme risk (WBGT 32.94), alerting contacts:
+  [SIMULATED] To +91000000043: [HEAT ALERT] Ward 43 has reached Extreme risk (WBGT 32.94). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000143: [HEAT ALERT] Ward 43 is at Extreme risk today (WBGT 32.94). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000243: [HEAT ALERT] Ward 43 is at Extreme risk (WBGT 32.94). Please prepare for potential heat-related admissions today.
+
+Ward 05 -- Extreme risk (WBGT 32.89), alerting contacts:
+  [SIMULATED] To +91000000005: [HEAT ALERT] Ward 05 has reached Extreme risk (WBGT 32.89). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000105: [HEAT ALERT] Ward 05 is at Extreme risk today (WBGT 32.89). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000205: [HEAT ALERT] Ward 05 is at Extreme risk (WBGT 32.89). Please prepare for potential heat-related admissions today.
+
+Ward 44 -- Extreme risk (WBGT 32.89), alerting contacts:
+  [SIMULATED] To +91000000044: [HEAT ALERT] Ward 44 has reached Extreme risk (WBGT 32.89). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000144: [HEAT ALERT] Ward 44 is at Extreme risk today (WBGT 32.89). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000244: [HEAT ALERT] Ward 44 is at Extreme risk (WBGT 32.89). Please prepare for potential heat-related admissions today.
+
+Ward 09 -- Extreme risk (WBGT 32.74), alerting contacts:
+  [SIMULATED] To +91000000009: [HEAT ALERT] Ward 09 has reached Extreme risk (WBGT 32.74). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000109: [HEAT ALERT] Ward 09 is at Extreme risk today (WBGT 32.74). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000209: [HEAT ALERT] Ward 09 is at Extreme risk (WBGT 32.74). Please prepare for potential heat-related admissions today.
+
+Ward 11 -- Extreme risk (WBGT 32.47), alerting contacts:
+  [SIMULATED] To +91000000011: [HEAT ALERT] Ward 11 has reached Extreme risk (WBGT 32.47). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000111: [HEAT ALERT] Ward 11 is at Extreme risk today (WBGT 32.47). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000211: [HEAT ALERT] Ward 11 is at Extreme risk (WBGT 32.47). Please prepare for potential heat-related admissions today.
+
+Ward 45 -- Extreme risk (WBGT 32.38), alerting contacts:
+  [SIMULATED] To +91000000045: [HEAT ALERT] Ward 45 has reached Extreme risk (WBGT 32.38). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000145: [HEAT ALERT] Ward 45 is at Extreme risk today (WBGT 32.38). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000245: [HEAT ALERT] Ward 45 is at Extreme risk (WBGT 32.38). Please prepare for potential heat-related admissions today.
+
+Ward 27 -- Extreme risk (WBGT 32.26), alerting contacts:
+  [SIMULATED] To +91000000027: [HEAT ALERT] Ward 27 has reached Extreme risk (WBGT 32.26). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000127: [HEAT ALERT] Ward 27 is at Extreme risk today (WBGT 32.26). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000227: [HEAT ALERT] Ward 27 is at Extreme risk (WBGT 32.26). Please prepare for potential heat-related admissions today.
+
+Ward 46 -- Extreme risk (WBGT 32.2), alerting contacts:
+  [SIMULATED] To +91000000046: [HEAT ALERT] Ward 46 has reached Extreme risk (WBGT 32.2). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000146: [HEAT ALERT] Ward 46 is at Extreme risk today (WBGT 32.2). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000246: [HEAT ALERT] Ward 46 is at Extreme risk (WBGT 32.2). Please prepare for potential heat-related admissions today.
+
+Ward 34 -- Extreme risk (WBGT 32.17), alerting contacts:
+  [SIMULATED] To +91000000034: [HEAT ALERT] Ward 34 has reached Extreme risk (WBGT 32.17). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000134: [HEAT ALERT] Ward 34 is at Extreme risk today (WBGT 32.17). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000234: [HEAT ALERT] Ward 34 is at Extreme risk (WBGT 32.17). Please prepare for potential heat-related admissions today.
+
+Ward 06 -- High risk (WBGT 31.69), alerting contacts:
+  [SIMULATED] To +91000000006: [HEAT ALERT] Ward 06 has reached High risk (WBGT 31.69). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000106: [HEAT ALERT] Ward 06 is at High risk today (WBGT 31.69). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000206: [HEAT ALERT] Ward 06 is at High risk (WBGT 31.69). Please prepare for potential heat-related admissions today.
+
+Ward 10 -- High risk (WBGT 31.69), alerting contacts:
+  [SIMULATED] To +91000000010: [HEAT ALERT] Ward 10 has reached High risk (WBGT 31.69). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000110: [HEAT ALERT] Ward 10 is at High risk today (WBGT 31.69). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000210: [HEAT ALERT] Ward 10 is at High risk (WBGT 31.69). Please prepare for potential heat-related admissions today.
+
+Ward 26 -- High risk (WBGT 31.66), alerting contacts:
+  [SIMULATED] To +91000000026: [HEAT ALERT] Ward 26 has reached High risk (WBGT 31.66). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000126: [HEAT ALERT] Ward 26 is at High risk today (WBGT 31.66). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000226: [HEAT ALERT] Ward 26 is at High risk (WBGT 31.66). Please prepare for potential heat-related admissions today.
+
+Ward 13 -- High risk (WBGT 31.57), alerting contacts:
+  [SIMULATED] To +91000000013: [HEAT ALERT] Ward 13 has reached High risk (WBGT 31.57). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000113: [HEAT ALERT] Ward 13 is at High risk today (WBGT 31.57). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000213: [HEAT ALERT] Ward 13 is at High risk (WBGT 31.57). Please prepare for potential heat-related admissions today.
+
+Ward 41 -- High risk (WBGT 31.36), alerting contacts:
+  [SIMULATED] To +91000000041: [HEAT ALERT] Ward 41 has reached High risk (WBGT 31.36). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000141: [HEAT ALERT] Ward 41 is at High risk today (WBGT 31.36). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000241: [HEAT ALERT] Ward 41 is at High risk (WBGT 31.36). Please prepare for potential heat-related admissions today.
+
+Ward 48 -- High risk (WBGT 31.33), alerting contacts:
+  [SIMULATED] To +91000000048: [HEAT ALERT] Ward 48 has reached High risk (WBGT 31.33). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000148: [HEAT ALERT] Ward 48 is at High risk today (WBGT 31.33). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000248: [HEAT ALERT] Ward 48 is at High risk (WBGT 31.33). Please prepare for potential heat-related admissions today.
+
+Ward 03 -- High risk (WBGT 31.12), alerting contacts:
+  [SIMULATED] To +91000000003: [HEAT ALERT] Ward 03 has reached High risk (WBGT 31.12). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000103: [HEAT ALERT] Ward 03 is at High risk today (WBGT 31.12). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000203: [HEAT ALERT] Ward 03 is at High risk (WBGT 31.12). Please prepare for potential heat-related admissions today.
+
+Ward 37 -- High risk (WBGT 30.97), alerting contacts:
+  [SIMULATED] To +91000000037: [HEAT ALERT] Ward 37 has reached High risk (WBGT 30.97). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000137: [HEAT ALERT] Ward 37 is at High risk today (WBGT 30.97). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000237: [HEAT ALERT] Ward 37 is at High risk (WBGT 30.97). Please prepare for potential heat-related admissions today.
+
+Ward 36 -- High risk (WBGT 30.94), alerting contacts:
+  [SIMULATED] To +91000000036: [HEAT ALERT] Ward 36 has reached High risk (WBGT 30.94). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000136: [HEAT ALERT] Ward 36 is at High risk today (WBGT 30.94). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000236: [HEAT ALERT] Ward 36 is at High risk (WBGT 30.94). Please prepare for potential heat-related admissions today.
+
+Ward 02 -- High risk (WBGT 30.73), alerting contacts:
+  [SIMULATED] To +91000000002: [HEAT ALERT] Ward 02 has reached High risk (WBGT 30.73). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000102: [HEAT ALERT] Ward 02 is at High risk today (WBGT 30.73). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000202: [HEAT ALERT] Ward 02 is at High risk (WBGT 30.73). Please prepare for potential heat-related admissions today.
+
+Ward 47 -- High risk (WBGT 30.64), alerting contacts:
+  [SIMULATED] To +91000000047: [HEAT ALERT] Ward 47 has reached High risk (WBGT 30.64). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000147: [HEAT ALERT] Ward 47 is at High risk today (WBGT 30.64). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000247: [HEAT ALERT] Ward 47 is at High risk (WBGT 30.64). Please prepare for potential heat-related admissions today.
+
+Ward 01 -- High risk (WBGT 30.4), alerting contacts:
+  [SIMULATED] To +91000000001: [HEAT ALERT] Ward 01 has reached High risk (WBGT 30.4). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000101: [HEAT ALERT] Ward 01 is at High risk today (WBGT 30.4). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000201: [HEAT ALERT] Ward 01 is at High risk (WBGT 30.4). Please prepare for potential heat-related admissions today.
+
+Ward 07 -- High risk (WBGT 30.31), alerting contacts:
+  [SIMULATED] To +91000000007: [HEAT ALERT] Ward 07 has reached High risk (WBGT 30.31). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000107: [HEAT ALERT] Ward 07 is at High risk today (WBGT 30.31). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000207: [HEAT ALERT] Ward 07 is at High risk (WBGT 30.31). Please prepare for potential heat-related admissions today.
+
+Ward 12 -- High risk (WBGT 30.13), alerting contacts:
+  [SIMULATED] To +91000000012: [HEAT ALERT] Ward 12 has reached High risk (WBGT 30.13). Recommend activating cooling centers and coordinating outdoor-work advisories for this ward.
+  [SIMULATED] To +91000000112: [HEAT ALERT] Ward 12 is at High risk today (WBGT 30.13). Please check on elderly/vulnerable residents in your area and advise against outdoor exposure 12 PM-4 PM.
+  [SIMULATED] To +91000000212: [HEAT ALERT] Ward 12 is at High risk (WBGT 30.13). Please prepare for potential heat-related admissions today.
+
+48 ward(s) triggered alerts out of 48 total wards.
+(TWILIO_ENABLED is False -- these were simulated, not actually sent. Set TWILIO_ENABLED = True and fill in your credentials to send real SMS.)

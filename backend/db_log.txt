@@ -1,0 +1,10 @@
+Database initialized (tables created if they didn't already exist).
+Loaded 48 wards into the database.
+Saved snapshot #1 (2026-09-10T13:00) with 48 ward risk records to the database.
+
+Most recent ward risk data (top 5 highest risk):
+  Ward 14: Extreme (adjusted WBGT 38.94) -- as of 2026-09-10T13:00
+  Ward 30: Extreme (adjusted WBGT 38.94) -- as of 2026-09-10T13:00
+  Ward 39: Extreme (adjusted WBGT 38.94) -- as of 2026-09-10T13:00
+  Ward 38: Extreme (adjusted WBGT 38.12) -- as of 2026-09-10T13:00
+  Ward 25: Extreme (adjusted WBGT 37.93) -- as of 2026-09-10T13:00

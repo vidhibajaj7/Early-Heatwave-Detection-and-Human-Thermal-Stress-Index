@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HeatResilience - Emergency Decision Support System</title>
+  
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app-layout">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="brand">
+        <i class="fa-solid fa-fire-flame-curved brand-icon"></i>
+        <h2>HeatAlert<span>.gov</span></h2>
+      </div>
+
+      <nav class="nav-menu">
+        <button class="nav-btn active" onclick="switchTab('dashboard')">
+          <i class="fa-solid fa-map-location-dot"></i> <span data-i18n="nav_gis">GIS Command Center</span>
+        </button>
+        <button class="nav-btn" onclick="switchTab('analytics')">
+          <i class="fa-solid fa-chart-line"></i> <span data-i18n="nav_analytics">Heat Trends & AI</span>
+        </button>
+        <button class="nav-btn" onclick="switchTab('shelters')">
+          <i class="fa-solid fa-faucet-drip"></i> <span data-i18n="nav_shelters">Cooling Shelters</span>
+        </button>
+        <button class="nav-btn" onclick="switchTab('reports')">
+          <i class="fa-solid fa-bullhorn"></i> <span data-i18n="nav_citizen">Citizen Incident Desk</span>
+        </button>
+      </nav>
+
+      <!-- Sidebar Hotline Box -->
+      <div class="sidebar-hotlines">
+        <h4><i class="fa-solid fa-phone-volume"></i> Emergency Hotlines</h4>
+        <ul>
+          <li><span>Medical Ambulance:</span> <strong>108</strong></li>
+          <li><span>Disaster Relief:</span> <strong>1070</strong></li>
+          <li><span>Heat Helpline:</span> <strong>1077</strong></li>
+          <li><span>Municipal Control:</span> <strong>155303</strong></li>
+        </ul>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="status-indicator">
+          <span class="pulse-dot"></span> <span data-i18n="system_live">System Live: Telemetry Active</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="main-content">
+      
+      <!-- Top Hotline Ticker Bar -->
+      <div class="hotline-ticker">
+        <i class="fa-solid fa-triangle-exclamation pulse-icon"></i>
+        <span><strong>CRITICAL HEATWAVE HOTLINES:</strong> Emergency Medical: <strong>108</strong> | City Relief Desk: <strong>1077</strong> | Red Cross Heat Unit: <strong>1800-11-2828</strong></span>
+      </div>
+
+      <!-- Key Performance Indicators -->
+      <header class="top-bar">
+        <div class="metric-card">
+          <span class="label" data-i18n="metric_wbgt">Citywide Mean WBGT</span>
+          <span class="value high" id="mean-wbgt-val">33.4°C</span>
+        </div>
+        <div class="metric-card">
+          <span class="label" data-i18n="metric_risk">High/Extreme Wards</span>
+          <span class="value extreme">18 / 48</span>
+        </div>
+        <div class="metric-card">
+          <span class="label" data-i18n="metric_shelters">Cooling Shelters Active</span>
+          <span class="value normal">124 Safe Zones</span>
+        </div>
+        
+        <div class="metric-card controls-card">
+          <span class="label" data-i18n="label_language">Language / Mode</span>
+          <div class="top-controls-row">
+            <select id="lang-select" class="lang-dropdown" onchange="changeLanguage(this.value)">
+              <option value="en">English</option>
+              <option value="hi">हिंदी (Hindi)</option>
+              <option value="gu">ગુજરાતી (Gujarati)</option>
+            </select>
+            <div class="mode-pills">
+              <button id="btn-live" class="pill-btn active" onclick="switchMode('live')">Live</button>
+              <button id="btn-demo" class="pill-btn" onclick="switchMode('demo')">May '24 Demo</button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- TAB 1: GIS COMMAND CENTER -->
+      <section id="tab-dashboard" class="tab-panel active">
+        <div class="panel-header map-header-flex">
+          <div>
+            <h2 data-i18n="gis_title">Spatial Heat & IoT Sensor Monitoring</h2>
+            <p data-i18n="gis_subtitle">Click wards, IoT stations, or hospitals to view micro-climates and generate emergency routes.</p>
+          </div>
+          <div class="map-top-btns">
+            <button class="layer-toggle-btn hospital-toggle-btn" onclick="toggleHospitalDrawer()">
+              <i class="fa-solid fa-hospital"></i> Hospital Finder Taskbar
+            </button>
+            <button class="layer-toggle-btn" id="sensor-toggle-btn" onclick="toggleIoTSensors()">
+              <i class="fa-solid fa-microchip"></i> <span id="sensor-btn-text">Hide IoT Stations</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Interactive Map & Hospital Taskbar Layout -->
+        <div class="map-wrapper">
+          <div id="map"></div>
+
+          <!-- Hospital Side Taskbar Drawer -->
+          <div id="hospital-drawer" class="hospital-drawer">
+            <div class="drawer-header">
+              <h3><i class="fa-solid fa-hospital-user"></i> Emergency Hospitals</h3>
+              <button class="close-drawer-btn" onclick="toggleHospitalDrawer()"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <p class="drawer-sub">Select a hospital to route directly from current ward selection:</p>
+            <div id="hospital-list" class="hospital-list">
+              <!-- Dynamically Populated by script.js -->
+            </div>
+          </div>
+        </div>
+
+        <div class="legend-bar">
+          <span class="legend-item low">Low (<28°C)</span>
+          <span class="legend-item moderate">Moderate (28-32°C)</span>
+          <span class="legend-item high">High (32-36°C)</span>
+          <span class="legend-item extreme">Extreme (>36°C)</span>
+          <span class="legend-item iot"><i class="fa-solid fa-tower-cell"></i> Live IoT Sensor</span>
+          <span class="legend-item hospital-badge"><i class="fa-solid fa-h-square"></i> Trauma Hospital</span>
+        </div>
+
+        <div class="action-card">
+          <div id="ward-info-content">
+            <h3><i class="fa-solid fa-hand-pointer"></i> <span data-i18n="prompt_select">Select a ward polygon on the map</span></h3>
+            <p data-i18n="prompt_sub">Targeted heatwave dispatch controls and nearest shelter/hospital routing will unlock upon selecting an administrative zone.</p>
+          </div>
+
+          <div id="alert-action-area" class="alert-area hidden">
+            <div class="alert-btn-row">
+              <button class="secondary-action-btn" onclick="findNearestShelterRoute()">
+                <i class="fa-solid fa-route"></i> Route to Nearest Cooling Shelter
+              </button>
+              <button class="secondary-action-btn hospital-action-btn" onclick="findNearestHospitalRoute()">
+                <i class="fa-solid fa-truck-medical"></i> Route to Nearest Hospital
+              </button>
+            </div>
+            <textarea id="alert-msg" rows="3" placeholder="Write emergency advisory message..."></textarea>
+            <button id="send-alert-btn" disabled onclick="sendAlert()">
+              <i class="fa-solid fa-paper-plane"></i> Dispatch Advisory Alert (SMS & Web)
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: ANALYTICS & AI FORECAST -->
+      <section id="tab-analytics" class="tab-panel">
+        <div class="panel-header">
+          <h2 data-i18n="analytics_title">Predictive Heatwave & AI Analytics</h2>
+          <p data-i18n="analytics_sub">48-hour neural model predictions and vulnerability cross-analysis.</p>
+        </div>
+
+        <div class="ai-forecast-card">
+          <div class="ai-badge"><i class="fa-solid fa-robot"></i> AI Risk Model Active</div>
+          <h3>48-Hour Machine Learning Heat Risk Prediction</h3>
+          <p>XGBoost model predicts a <strong>+3.2°C WBGT surge</strong> in North-West wards over the next 48 hours due to low wind speeds and elevated humidity.</p>
+          <div class="ai-metrics-row">
+            <div class="ai-stat"><span>Predicted Peak WBGT:</span> <strong>38.1°C (Extreme)</strong></div>
+            <div class="ai-stat"><span>Confidence Score:</span> <strong>94.2%</strong></div>
+            <div class="ai-stat"><span>Action Required:</span> <strong class="text-danger">Issue Pre-Heatwave Warning</strong></div>
+          </div>
+        </div>
+
+        <div class="analytics-grid">
+          <div class="chart-card">
+            <h3>7-Day Temperature & Humidity Trend (°C / %)</h3>
+            <div class="chart-container">
+              <canvas id="trendChart"></canvas>
+            </div>
+          </div>
+          <div class="chart-card">
+            <h3>Ward Vulnerability Matrix (Elderly Density vs. Green Canopy Cover)</h3>
+            <div class="chart-container">
+              <canvas id="vulnerabilityChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: COOLING SHELTERS -->
+      <section id="tab-shelters" class="tab-panel">
+        <div class="panel-header">
+          <h2>Cooling Infrastructure Directory</h2>
+          <p>Locate operational water ATMs, green shade roofs, and emergency cooling spaces.</p>
+        </div>
+
+        <div class="shelter-grid">
+          <div class="shelter-card">
+            <div class="shelter-header">
+              <h3>Sardar Patel Community Hall</h3>
+              <span class="status-badge open">Open • Air Conditioned</span>
+            </div>
+            <p><i class="fa-solid fa-location-dot"></i> Ward 12, Navrangpura</p>
+            <p><i class="fa-solid fa-users"></i> Capacity: 250 Persons | Free Water Available</p>
+          </div>
+
+          <div class="shelter-card">
+            <div class="shelter-header">
+              <h3>Maninagar Public Health Center</h3>
+              <span class="status-badge open">Open • Medical Aid</span>
+            </div>
+            <p><i class="fa-solid fa-location-dot"></i> Ward 24, Maninagar</p>
+            <p><i class="fa-solid fa-capsules"></i> ORS Sachets & Emergency First Aid On-Site</p>
+          </div>
+
+          <div class="shelter-card">
+            <div class="shelter-header">
+              <h3>Kankaria Lake Shade Pavilion</h3>
+              <span class="status-badge busy">High Capacity</span>
+            </div>
+            <p><i class="fa-solid fa-location-dot"></i> Ward 30, Kankaria</p>
+            <p><i class="fa-solid fa-tree"></i> Natural Canopy Shade & misting fans deployed</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: CITIZEN REPORTING -->
+      <section id="tab-reports" class="tab-panel">
+        <div class="panel-header">
+          <h2>Crowd-Sourced Incident Desk</h2>
+          <p>Real-time citizen reporting for heat distress, water pump failures, and urban heat islands.</p>
+        </div>
+
+        <div class="reports-layout">
+          <form class="report-form" onsubmit="submitReport(event)">
+            <h3>Log New Incident</h3>
+            <div class="form-group">
+              <label>Incident Type</label>
+              <select id="report-type" required>
+                <option value="Heat Exhaustion">Heat Exhaustion / Illness Case</option>
+                <option value="Water Pump Broken">Water ATM / Pump Failure</option>
+                <option value="Unshaded Public Spot">Extreme Unshaded Public Spot</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Location / Ward</label>
+              <input type="text" id="report-location" placeholder="e.g., Kalupur Railway Station Area" required>
+            </div>
+            <div class="form-group">
+              <label>Details</label>
+              <textarea id="report-desc" rows="3" placeholder="Describe the current situation..." required></textarea>
+            </div>
+            <button type="submit" class="submit-btn"><i class="fa-solid fa-plus"></i> Submit Field Report</button>
+          </form>
+
+          <div class="reports-feed">
+            <h3>Live Citizen Field Feed</h3>
+            <div id="feed-container">
+              <div class="feed-item">
+                <span class="time">10 mins ago</span>
+                <strong>Water ATM Disrupted</strong> - Ward 14 (Ghatlodia)
+                <p>Public water kiosk near bus stop has no water supply.</p>
+              </div>
+              <div class="feed-item urgent">
+                <span class="time">25 mins ago</span>
+                <strong>Heat Stroke Patient Assisted</strong> - Ward 8 (Sabarmati)
+                <p>Construction worker assisted with ORS and transferred to shaded shelter.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- FLOATING CHATBOT WIDGET -->
+  <div id="chat-widget" class="chat-widget-container">
+    <div id="chat-window" class="chat-window hidden">
+      <div class="chat-header">
+        <div class="chat-title">
+          <i class="fa-solid fa-headset"></i>
+          <div>
+            <h4>HeatResilience Assistant</h4>
+            <span class="online-status">● Online | AI Decision Support</span>
+          </div>
+        </div>
+        <button class="chat-close-btn" onclick="toggleChat()"><i class="fa-solid fa-minus"></i></button>
+      </div>
+
+      <div id="chat-messages" class="chat-messages">
+        <div class="chat-bubble bot">
+          Hello! I am your <strong>Heat Emergency & Concept Assistant</strong>. Ask me about our system, heat stroke precautions, nearest hospitals, or how WBGT works!
+        </div>
+      </div>
+
+      <div class="chat-input-area">
+        <input type="text" id="chat-input" placeholder="Ask about concept, symptoms, hotline..." onkeypress="handleChatKeyPress(event)">
+        <button onclick="sendChatMessage()"><i class="fa-solid fa-paper-plane"></i></button>
+      </div>
+    </div>
+
+    <button id="chat-toggle-btn" class="chat-toggle-btn" onclick="toggleChat()">
+      <i class="fa-solid fa-comments"></i>
+      <span>Chat & Help</span>
+    </button>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
