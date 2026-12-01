@@ -2,8 +2,8 @@ const express = require('express');
 const cors = require('cors');
 const fs = require('fs');
 const path = require('path');
-
 const app = express();
+
 app.use(cors());
 app.use(express.json());
 
@@ -73,17 +73,13 @@ app.get('/api/sensors', (req, res) => {
 // Ward Map Data Endpoint
 app.get('/api/ward-data', (req, res) => {
   const mode = req.query.mode || 'live';
-
   const possiblePaths = [
     path.join(__dirname, '../data/ahmedabad_wards.geojson'),
     path.join(__dirname, '../data/ahmedabad.geojson'),
     path.join(__dirname, './ahmedabad_wards.geojson')
   ];
-
   const filePathFound = possiblePaths.find(p => fs.existsSync(p));
-
   if (!filePathFound) {
-    // Return fallback GeoJSON directly if local file isn't present
     let data = JSON.parse(JSON.stringify(fallbackGeoJSON));
     data.features.forEach((feature, index) => {
       if (mode === 'live') {
@@ -97,10 +93,8 @@ app.get('/api/ward-data', (req, res) => {
     });
     return res.json(data);
   }
-
   fs.readFile(filePathFound, 'utf8', (err, data) => {
     if (err) return res.json(fallbackGeoJSON);
-
     try {
       const geojsonData = JSON.parse(data);
       geojsonData.features.forEach((feature, index) => {
@@ -123,7 +117,6 @@ app.get('/api/ward-data', (req, res) => {
 // Emergency Alert Dispatcher
 app.post('/api/trigger-alert', (req, res) => {
   const { ward_name, risk_level, mode, message, dispatch_channels } = req.body;
-
   console.log('\n========================================');
   console.log('🚨 EMERGENCY HEATWAVE ALERT BROADCAST 🚨');
   console.log(`Target Ward: ${ward_name}`);
@@ -132,7 +125,6 @@ app.post('/api/trigger-alert', (req, res) => {
   console.log(`Channels   : ${(dispatch_channels || ['SMS']).join(', ')}`);
   console.log(`Payload    : "${message}"`);
   console.log('========================================\n');
-
   res.json({ success: true, timestamp: new Date().toISOString() });
 });
 
